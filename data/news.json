@@ -1,5 +1,49 @@
 [
   {
+    "id": "https://www.bbc.co.uk/news/articles/cm752q30q5leo#0",
+    "originalTitle": "Dozens killed in Myanmar military strikes on wedding venue and school",
+    "urduTitle": "Dozens killed in Myanmar military strikes on wedding venue and school",
+    "urduSummary": "Air strikes by Myanmar's military government have killed dozens of civilians across the South East Asian nation in recent days.",
+    "source": "BBC World",
+    "link": "https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&at_campaign=rss",
+    "pubDate": "2026-11-28T16:53:20.000Z",
+    "category": "world",
+    "imageUrl": null
+  },
+  {
+    "id": "https://www.aljazeera.com/?t=1795911454",
+    "originalTitle": "Pilot ordered to abort landing as earthquake shakes LAX",
+    "urduTitle": "Pilot ordered to abort landing as earthquake shakes LAX",
+    "urduSummary": "Air traffic controllers ordered a Delta Airlines plane to abort its landing at Los Angeles International Airport.",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/pilot-ordered-to-abort-landing-as-earthquake-shakes-lax?traffic_source=rss",
+    "pubDate": "2026-11-29T00:25:48.000Z",
+    "category": "world",
+    "imageUrl": null
+  },
+  {
+    "id": "https://www.aljazeera.com/?t=1795907126",
+    "originalTitle": "Iran war live: Tanker on fire in Hormuz as fighting in Yemen continues",
+    "urduTitle": "Iran war live: Tanker on fire in Hormuz as fighting in Yemen continues",
+    "urduSummary": "Iran's navy has said an oil tanker caught fire after hitting a naval mine east of the Strait of Hormuz.",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/liveblog/2026/11/29/iran-war-live-tanker-on-fire-in-hormuz-as-fighting-in-yemen-continues?traffic_source=rss",
+    "pubDate": "2026-11-29T00:00:47.000Z",
+    "category": "world",
+    "imageUrl": null
+  },
+  {
+    "id": "https://www.aljazeera.com/?t=1795905152",
+    "originalTitle": "Iran warns Iraq against becoming Trump’s ‘instrument’ amid border crackdown",
+    "urduTitle": "Iran warns Iraq against becoming Trump’s ‘instrument’ amid border crackdown",
+    "urduSummary": "Iraq's unofficial border crossings are part of a broader campaign to combat oil smuggling.",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/11/28/iran-warns-iraq-against-becoming-trumps-instrument-amid-border-crackdown?traffic_source=rss",
+    "pubDate": "2026-11-28T23:57:47.000Z",
+    "category": "world",
+    "imageUrl": null
+  },
+  {
     "id": "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno#0",
     "originalTitle": "Argentina's bid to stop Falklands oil drilling rejected",
     "urduTitle": "Argentina's bid to stop Falklands oil drilling rejected",
@@ -502,50 +546,6 @@
     "source": "BBC World",
     "link": "https://www.bbc.co.uk/news/articles/cmx27g533zwyo?at_medium=RSS&at_campaign=rss",
     "pubDate": "2026-11-25T12:21:49.000Z",
-    "category": "world",
-    "imageUrl": null
-  },
-  {
-    "id": "https://www.bbc.co.uk/news/articles/cw24e17v9e51o#0",
-    "originalTitle": "My family were killed in Ukraine. My mum blamed Zelensky's troops - the truth is complicated",
-    "urduTitle": "My family were killed in Ukraine. My mum blamed Zelensky's troops - the truth is complicated",
-    "urduSummary": "BBC journalist Anastasiya Gribanova investigates who killed her father and grandparents in the war.",
-    "source": "BBC World",
-    "link": "https://www.bbc.co.uk/news/articles/cw24e17v9e51o?at_medium=RSS&at_campaign=rss",
-    "pubDate": "2026-11-25T00:54:13.000Z",
-    "category": "world",
-    "imageUrl": null
-  },
-  {
-    "id": "https://www.aljazeera.com/?t=1795609392",
-    "originalTitle": "US court convicts Huawei of theft: A history of Chinese firm’s global woes",
-    "urduTitle": "US court convicts Huawei of theft: A history of Chinese firm’s global woes",
-    "urduSummary": "Chinese tech giant has faced legal problems from Europe to Asia, and its products have been banned in trade war with US.",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/11/25/us-court-convicts-huawei-of-theft-a-history-of-chinese-firms-global-woes?traffic_source=rss",
-    "pubDate": "2026-11-25T13:37:51.000Z",
-    "category": "world",
-    "imageUrl": null
-  },
-  {
-    "id": "https://www.aljazeera.com/?t=1795606548",
-    "originalTitle": "‘Second home’: Why Israel is celebrating Jensen Huang’s return to Nvidia",
-    "urduTitle": "‘Second home’: Why Israel is celebrating Jensen Huang’s return to Nvidia",
-    "urduSummary": "Israel's tech sector and economy have strong ties to chip giant Nvidia, which invests billions of dollars.",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/features/2026/11/25/second-home-why-israel-is-celebrating-jensen-huangs-return-to-nvidia?traffic_source=rss",
-    "pubDate": "2026-11-25T13:04:17.000Z",
-    "category": "world",
-    "imageUrl": null
-  },
-  {
-    "id": "https://www.aljazeera.com/?t=1795608192",
-    "originalTitle": "Solomon Islands signs security deal with Australia",
-    "urduTitle": "Solomon Islands signs security deal with Australia",
-    "urduSummary": "Solomon Islands will have to consult Canberra before making new security or infrastructure deals under new pact.",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/11/25/solomon-islands-signs-security-deal-with-australia?traffic_source=rss",
-    "pubDate": "2026-11-25T13:02:45.000Z",
     "category": "world",
     "imageUrl": null
   }
