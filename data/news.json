@@ -1,5 +1,82 @@
 [
   {
+    "id": "https://www.bbc.co.uk/news/articles/cm1dvznyq7eko#0",
+    "originalTitle": "Obama and Clinton lead tributes after billionaire investor Warren Buffett dies aged 96",
+    "urduTitle": "Obama and Clinton lead tributes after billionaire investor Warren Buffett dies aged 96",
+    "urduSummary": "Buffett was the world's seventh-richest man, according to Forbes – and was well known for promising to give most of it away.",
+    "source": "BBC World",
+    "link": "https://www.bbc.co.uk/news/articles/cm1dvznyq7eko?at_medium=RSS&at_campaign=rss",
+    "pubDate": "2026-12-02T09:37:40.000Z",
+    "category": "world",
+    "imageUrl": null
+  },
+  {
+    "id": "https://www.bbc.co.uk/news/articles/cmedqgwegjzqo#0",
+    "originalTitle": "Asbestos in the air: Russian strikes spark fears of hidden health crisis in Ukraine",
+    "urduTitle": "Asbestos in the air: Russian strikes spark fears of hidden health crisis in Ukraine",
+    "urduSummary": "The UN estimates that some 70% of Ukraine's roofs contain asbestos, a deadly carcinogenic material.",
+    "source": "BBC World",
+    "link": "https://www.bbc.co.uk/news/articles/cmedqgwegjzqo?at_medium=RSS&at_campaign=rss",
+    "pubDate": "2026-12-02T00:23:36.000Z",
+    "category": "world",
+    "imageUrl": null
+  },
+  {
+    "id": "https://www.bbc.co.uk/news/articles/c6y80j3yexgyo#0",
+    "originalTitle": "US considering new Arctic strategy that would push allies to ramp up security spending",
+    "urduTitle": "US considering new Arctic strategy that would push allies to ramp up security spending",
+    "urduSummary": "It would pressure Canada, the UK and others to increase spending in the region, according to a draft of the plan obtained by the BBC.",
+    "source": "BBC World",
+    "link": "https://www.bbc.co.uk/news/articles/c6y80j3yexgyo?at_medium=RSS&at_campaign=rss",
+    "pubDate": "2026-12-02T10:18:44.000Z",
+    "category": "world",
+    "imageUrl": null
+  },
+  {
+    "id": "https://www.cnn.com/videos/tech/2024/07/20/smr-clarke-on-summmer-2024-blackout.cnn",
+    "originalTitle": "",
+    "urduTitle": "",
+    "urduSummary": "Airlines, banks, casinos, package deliveries, and emergency services around the world are recovering today from what could be \"the largest tech outage in history.\" the root cause was not a foreign agent but linked back to a software update issued by a u-s based cybersecurity firm called \"Crowd Strike.\"  Could this have been avoided?",
+    "source": "CNN Tech",
+    "link": "https://www.cnn.com/videos/tech/2024/07/20/smr-clarke-on-summmer-2024-blackout.cnn",
+    "pubDate": "2026-12-02T13:26:49.024Z",
+    "category": "tech",
+    "imageUrl": null
+  },
+  {
+    "id": "https://www.aljazeera.com/?t=1796211521",
+    "originalTitle": "‘It’s humiliating’: Common Iranians bear the brunt of US siege",
+    "urduTitle": "‘It’s humiliating’: Common Iranians bear the brunt of US siege",
+    "urduSummary": "Iranian economy is projected to take more blows, while US sanctions also isolate people, ostensibly to hurt the state.",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/2/common-iranians-bear-the-brunt-of-us-siege?traffic_source=rss",
+    "pubDate": "2026-12-02T13:13:54.000Z",
+    "category": "world",
+    "imageUrl": null
+  },
+  {
+    "id": "https://www.aljazeera.com/?t=1796214147",
+    "originalTitle": "UNESCO recognises Jerusalem bagel as Palestinian cultural heritage",
+    "urduTitle": "UNESCO recognises Jerusalem bagel as Palestinian cultural heritage",
+    "urduSummary": "Palestinian Foreign Ministry says the decision affirms the 'tangible and intangible Palestinian heritage of Jerusalem'.",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/2/unesco-recognises-jerusalem-bagel-as-palestinian-cultural-heritage?traffic_source=rss",
+    "pubDate": "2026-12-02T13:04:46.000Z",
+    "category": "world",
+    "imageUrl": null
+  },
+  {
+    "id": "https://www.aljazeera.com/?t=1796215319",
+    "originalTitle": "Floods in Gaza leave families facing harsh tent conditions",
+    "urduTitle": "Floods in Gaza leave families facing harsh tent conditions",
+    "urduSummary": "Severe rainstorms have caused deep flooding among the tents of displaced Palestinians in Gaza.",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/2/floods-in-gaza-leave-families-facing-harsh-tent-conditions?traffic_source=rss",
+    "pubDate": "2026-12-02T13:00:23.000Z",
+    "category": "world",
+    "imageUrl": null
+  },
+  {
     "id": "https://www.bbc.co.uk/news/articles/cmn907005893o#0",
     "originalTitle": "Israeli extremists set fire to churches in West Bank, drawing outrage",
     "urduTitle": "Israeli extremists set fire to churches in West Bank, drawing outrage",
@@ -469,83 +546,6 @@
     "source": "Al Jazeera",
     "link": "https://www.aljazeera.com/news/2026/11/28/el-nino-linked-deluges-flood-cities-in-peru-ecuador?traffic_source=rss",
     "pubDate": "2026-11-28T04:57:32.000Z",
-    "category": "world",
-    "imageUrl": null
-  },
-  {
-    "id": "https://www.aljazeera.com/?t=1795836511",
-    "originalTitle": "UN chief frontrunner urged to speak out over Albanese detention",
-    "urduTitle": "UN chief frontrunner urged to speak out over Albanese detention",
-    "urduSummary": "Albanese's detention poses a test for Costa Rica's candidate, Rebeca Grynspan, who has led the UN's recent straw poll.",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/11/28/un-chief-frontrunner-urged-to-speak-out-over-albanese-detention-2?traffic_source=rss",
-    "pubDate": "2026-11-28T04:46:16.000Z",
-    "category": "world",
-    "imageUrl": null
-  },
-  {
-    "id": "https://www.bbc.co.uk/news/articles/c8wy5p4gdnwvo#0",
-    "originalTitle": "Spanish PM and rivals rally supporters in final pitch for votes",
-    "urduTitle": "Spanish PM and rivals rally supporters in final pitch for votes",
-    "urduSummary": "Prime Minister Pedro Sánchez wants to defy the polls, and his main rivals accuse him of not telling the truth and of \"betrayal\".",
-    "source": "BBC World",
-    "link": "https://www.bbc.co.uk/news/articles/c8wy5p4gdnwvo?at_medium=RSS&at_campaign=rss",
-    "pubDate": "2026-11-27T21:55:53.000Z",
-    "category": "world",
-    "imageUrl": null
-  },
-  {
-    "id": "https://www.bbc.co.uk/news/articles/c3pw4yrr8kz9o#0",
-    "originalTitle": "Weary of war but with no sign of backing down, Kyiv faces another punishing winter",
-    "urduTitle": "Weary of war but with no sign of backing down, Kyiv faces another punishing winter",
-    "urduSummary": "Ukraine settles in for another devastating winter as the questions persists: how will it all end?",
-    "source": "BBC World",
-    "link": "https://www.bbc.co.uk/news/articles/c3pw4yrr8kz9o?at_medium=RSS&at_campaign=rss",
-    "pubDate": "2026-11-27T18:42:50.000Z",
-    "category": "world",
-    "imageUrl": null
-  },
-  {
-    "id": "https://www.aljazeera.com/?t=1795778909",
-    "originalTitle": "Will Taiwan vote to revive nuclear power – and why does that matter for AI?",
-    "urduTitle": "Will Taiwan vote to revive nuclear power – and why does that matter for AI?",
-    "urduSummary": "Voters will decide on Saturday whether to scrap the country's 'nuclear-free homeland' policy.",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/11/27/will-taiwan-vote-to-revive-nuclear-power-and-why-does-that-matter-for-ai?traffic_source=rss",
-    "pubDate": "2026-11-27T23:09:04.000Z",
-    "category": "world",
-    "imageUrl": null
-  },
-  {
-    "id": "https://www.aljazeera.com/?t=1795814247",
-    "originalTitle": "Kenyan cult leader guilty of manslaughter more than 123 starvation deaths",
-    "urduTitle": "Kenyan cult leader guilty of manslaughter more than 123 starvation deaths",
-    "urduSummary": "Paul Mackenzie, already serving 200 years, is the founder and pastor of the Good News International Church.",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/11/27/kenyan-cult-leader-guilty-of-manslaughter-more-than-123-starvation-deaths?traffic_source=rss",
-    "pubDate": "2026-11-27T22:33:17.000Z",
-    "category": "world",
-    "imageUrl": null
-  },
-  {
-    "id": "https://www.aljazeera.com/?t=1795815135",
-    "originalTitle": "US military says it disabled merchant ship trying to breach Iran blockade",
-    "urduTitle": "US military says it disabled merchant ship trying to breach Iran blockade",
-    "urduSummary": "The US military says it disabled the Palau-flagged ship’s propulsion but its crew was unharmed.",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/11/27/us-military-says-it-disabled-merchant-ship-trying-to-breach-iran-blockade?traffic_source=rss",
-    "pubDate": "2026-11-27T22:22:02.000Z",
-    "category": "world",
-    "imageUrl": null
-  },
-  {
-    "id": "https://www.bbc.co.uk/news/articles/cre3dj5n7dpwo#0",
-    "originalTitle": "Hundreds of thousands still without power after storms hit US on Thanksgiving",
-    "urduTitle": "Hundreds of thousands still without power after storms hit US on Thanksgiving",
-    "urduSummary": "Pennsylvania and neighbouring states remain badly affected on Friday after both coasts were lashed with wind and rain.",
-    "source": "BBC World",
-    "link": "https://www.bbc.co.uk/news/articles/cre3dj5n7dpwo?at_medium=RSS&at_campaign=rss",
-    "pubDate": "2026-11-27T10:26:28.000Z",
     "category": "world",
     "imageUrl": null
   }
