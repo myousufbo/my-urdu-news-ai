@@ -1,5 +1,82 @@
 [
   {
+    "id": "https://www.bbc.co.uk/news/videos/cq39gmk09wk7o#0",
+    "originalTitle": "Smoke rises from site of Serbia blast as cause remains unclear",
+    "urduTitle": "Smoke rises from site of Serbia blast as cause remains unclear",
+    "urduSummary": "The blast killed 13 people and injured almost 1,800 others, with residents still not allowed to return to their homes.",
+    "source": "BBC World",
+    "link": "https://www.bbc.co.uk/news/videos/cq39gmk09wk7o?at_medium=RSS&at_campaign=rss",
+    "pubDate": "2026-12-13T10:38:08.000Z",
+    "category": "world",
+    "imageUrl": null
+  },
+  {
+    "id": "https://www.bbc.co.uk/news/articles/c6jrevxpgnrgo#0",
+    "originalTitle": "What we know about the deadly Serbia factory blast",
+    "urduTitle": "What we know about the deadly Serbia factory blast",
+    "urduSummary": "Authorities have not ruled out the possibility of sabotage triggering multiple explosions that killed 11 people and injured hundreds.",
+    "source": "BBC World",
+    "link": "https://www.bbc.co.uk/news/articles/c6jrevxpgnrgo?at_medium=RSS&at_campaign=rss",
+    "pubDate": "2026-12-13T06:34:05.000Z",
+    "category": "world",
+    "imageUrl": null
+  },
+  {
+    "id": "https://www.bbc.co.uk/news/articles/c9n70n1j32m6o#0",
+    "originalTitle": "Family of slain chef Liang Jie Cai calls for unity as rallies honour him across US ",
+    "urduTitle": "Family of slain chef Liang Jie Cai calls for unity as rallies honour him across US ",
+    "urduSummary": "More than 100 rallies were held on Saturday in at least 84 cities as protesters demanded accountability for the killing of \"Jacky\" and better public safety.",
+    "source": "BBC World",
+    "link": "https://www.bbc.co.uk/news/articles/c9n70n1j32m6o?at_medium=RSS&at_campaign=rss",
+    "pubDate": "2026-12-13T00:13:23.000Z",
+    "category": "world",
+    "imageUrl": null
+  },
+  {
+    "id": "https://www.cnn.com/videos/tech/2024/07/20/smr-clarke-on-summmer-2024-blackout.cnn",
+    "originalTitle": "",
+    "urduTitle": "",
+    "urduSummary": "Airlines, banks, casinos, package deliveries, and emergency services around the world are recovering today from what could be \"the largest tech outage in history.\" the root cause was not a foreign agent but linked back to a software update issued by a u-s based cybersecurity firm called \"Crowd Strike.\"  Could this have been avoided?",
+    "source": "CNN Tech",
+    "link": "https://www.cnn.com/videos/tech/2024/07/20/smr-clarke-on-summmer-2024-blackout.cnn",
+    "pubDate": "2026-12-13T11:12:46.346Z",
+    "category": "tech",
+    "imageUrl": null
+  },
+  {
+    "id": "https://www.aljazeera.com/?t=1797151912",
+    "originalTitle": "Araghchi visits Libya, Niger: Why is Iran courting Tripoli and the Sahel?",
+    "urduTitle": "Araghchi visits Libya, Niger: Why is Iran courting Tripoli and the Sahel?",
+    "urduSummary": "Tehran seeks new markets and closer ties with African nations that have distanced themselves from the West, experts say.",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/13/araghchi-visits-libya-niger-why-is-iran-courting-tripoli-and-the-sahel?traffic_source=rss",
+    "pubDate": "2026-12-13T10:53:09.000Z",
+    "category": "world",
+    "imageUrl": null
+  },
+  {
+    "id": "https://www.aljazeera.com/?t=1797150919",
+    "originalTitle": "Chinese refiner says oil demand has peaked: What it means for Gulf, others",
+    "urduTitle": "Chinese refiner says oil demand has peaked: What it means for Gulf, others",
+    "urduSummary": "Oil producers from the Gulf region to Latin America have relied on Chinese demand for two decades. What happens now?",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/13/chinese-refiner-says-oil-demand-has-peaked-what-it-means-for-gulf-others?traffic_source=rss",
+    "pubDate": "2026-12-13T10:42:33.000Z",
+    "category": "world",
+    "imageUrl": null
+  },
+  {
+    "id": "https://www.aljazeera.com/?t=1797156193",
+    "originalTitle": "UFC 335: Diego Lopes wins ‘BMF’ title with 58-second KO of Charles Oliveira",
+    "urduTitle": "UFC 335: Diego Lopes wins ‘BMF’ title with 58-second KO of Charles Oliveira",
+    "urduSummary": "Lopes says he is 'in a good position' in the lightweight division after moving up from featherweight.",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/sports/2026/12/13/ufc-335-diego-lopes-wins-bmf-title-with-58-second-ko-of-charles-oliveira?traffic_source=rss",
+    "pubDate": "2026-12-13T10:39:11.000Z",
+    "category": "world",
+    "imageUrl": null
+  },
+  {
     "id": "https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o#0",
     "originalTitle": "Blast at Serbia explosives factory kills 11 and injures more than 1,700",
     "urduTitle": "Blast at Serbia explosives factory kills 11 and injures more than 1,700",
@@ -469,83 +546,6 @@
     "source": "BBC World",
     "link": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss",
     "pubDate": "2026-12-08T09:19:17.000Z",
-    "category": "world",
-    "imageUrl": null
-  },
-  {
-    "id": "https://www.bbc.co.uk/news/articles/c6kgremdd4rdo#0",
-    "originalTitle": "Two years after Assad, optimism gives way to realism in Syria",
-    "urduTitle": "Two years after Assad, optimism gives way to realism in Syria",
-    "urduSummary": "It may be more stable and secure, but many Syrians say life is now harder than it was under the Assads.",
-    "source": "BBC World",
-    "link": "https://www.bbc.co.uk/news/articles/c6kgremdd4rdo?at_medium=RSS&at_campaign=rss",
-    "pubDate": "2026-12-08T05:53:15.000Z",
-    "category": "world",
-    "imageUrl": null
-  },
-  {
-    "id": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo#0",
-    "originalTitle": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
-    "urduTitle": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
-    "urduSummary": "The move is intended to pressure Democrats and Republicans to come to an agreement on a budget by the 11 December deadline.",
-    "source": "BBC World",
-    "link": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss",
-    "pubDate": "2026-12-08T08:04:14.000Z",
-    "category": "world",
-    "imageUrl": null
-  },
-  {
-    "id": "https://www.aljazeera.com/?t=1796640922",
-    "originalTitle": "The Gambia shows why Africa must change more than its presidents",
-    "urduTitle": "The Gambia shows why Africa must change more than its presidents",
-    "urduSummary": "Barrow’s re-election exposes the dangers of democratic transitions that leave authoritarian power structures intact.",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/opinions/2026/12/8/the-gambia-shows-why-africa-must-change-more-than-its-presidents?traffic_source=rss",
-    "pubDate": "2026-12-08T08:37:24.000Z",
-    "category": "world",
-    "imageUrl": null
-  },
-  {
-    "id": "https://www.aljazeera.com/?t=1796713782",
-    "originalTitle": "Brazil proposes tax on Big Tech companies",
-    "urduTitle": "Brazil proposes tax on Big Tech companies",
-    "urduSummary": "President Lula da Silva’s government aims to address fiscal concerns by generating revenue, cuts and savings.",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/8/brazil-proposes-tax-on-big-tech-companies?traffic_source=rss",
-    "pubDate": "2026-12-08T08:30:43.000Z",
-    "category": "world",
-    "imageUrl": null
-  },
-  {
-    "id": "https://www.aljazeera.com/?t=1796716507",
-    "originalTitle": "Afghanistan says at least three soldiers killed in Pakistani strike",
-    "urduTitle": "Afghanistan says at least three soldiers killed in Pakistani strike",
-    "urduSummary": "A Pakistani air strike in Afghanistan’s Nimroz province on Monday has killed at least three soldiers, Kabul says.",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/8/afghanistan-says-at-least-three-soldiers-killed-in-pakistani-strike?traffic_source=rss",
-    "pubDate": "2026-12-08T08:00:47.000Z",
-    "category": "world",
-    "imageUrl": null
-  },
-  {
-    "id": "https://www.bbc.co.uk/news/articles/cmp3e89w1k08o#0",
-    "originalTitle": "Eisenkot in talks to broaden coalition ahead of vote that would unseat Netanyahu as Israel PM",
-    "urduTitle": "Eisenkot in talks to broaden coalition ahead of vote that would unseat Netanyahu as Israel PM",
-    "urduSummary": "Gadi Eisenkot has been negotiating with former coalition partners of Benjamin Netanyahu for weeks.",
-    "source": "BBC World",
-    "link": "https://www.bbc.co.uk/news/articles/cmp3e89w1k08o?at_medium=RSS&at_campaign=rss",
-    "pubDate": "2026-12-07T15:21:07.000Z",
-    "category": "world",
-    "imageUrl": null
-  },
-  {
-    "id": "https://www.bbc.co.uk/news/articles/c6n839em4570o#0",
-    "originalTitle": "Eisenkot's plan could make him Israel's next PM - but it's a gamble",
-    "urduTitle": "Eisenkot's plan could make him Israel's next PM - but it's a gamble",
-    "urduSummary": "The divided parliament must approve Gadi Eisenkot's new government in a precarious confidence vote in the next seven days.",
-    "source": "BBC World",
-    "link": "https://www.bbc.co.uk/news/articles/c6n839em4570o?at_medium=RSS&at_campaign=rss",
-    "pubDate": "2026-12-07T13:10:26.000Z",
     "category": "world",
     "imageUrl": null
   }
