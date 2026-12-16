@@ -1,5 +1,60 @@
 [
   {
+    "id": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po#0",
+    "originalTitle": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
+    "urduTitle": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
+    "urduSummary": "The two-day summit hosted at Trump's golf resort in Miami ends with the war in Ukraine dominating discussions, while yielding little progress on AI regulation.",
+    "source": "BBC World",
+    "link": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
+    "pubDate": "2026-12-16T05:53:15.000Z",
+    "category": "world",
+    "imageUrl": null
+  },
+  {
+    "id": "https://www.bbc.co.uk/news/videos/c6pv9gd1gg8ko#0",
+    "originalTitle": "G20 exposes rifts between Trump and allies on Russia",
+    "urduTitle": "G20 exposes rifts between Trump and allies on Russia",
+    "urduSummary": "The BBC's Sarah Smith highlights key moments from the summit - and the disagreements that surfaced between the US and its closest partners.",
+    "source": "BBC World",
+    "link": "https://www.bbc.co.uk/news/videos/c6pv9gd1gg8ko?at_medium=RSS&at_campaign=rss",
+    "pubDate": "2026-12-16T01:44:27.000Z",
+    "category": "world",
+    "imageUrl": null
+  },
+  {
+    "id": "https://www.aljazeera.com/?t=1797408890",
+    "originalTitle": "Argentina’s Milei rejects AI regulation at G20, backs Trump’s stance",
+    "urduTitle": "Argentina’s Milei rejects AI regulation at G20, backs Trump’s stance",
+    "urduSummary": "Argentina's Milei rejects AI regulation at G20, backs Trump's stance",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/16/argentinas-milei-rejects-ai-regulation-at-g20-backs-trumps-stance?traffic_source=rss",
+    "pubDate": "2026-12-16T08:17:07.000Z",
+    "category": "world",
+    "imageUrl": null
+  },
+  {
+    "id": "https://www.aljazeera.com/?t=1797400743",
+    "originalTitle": "Genocide is Israel’s crime, not Netanyahu’s alone",
+    "urduTitle": "Genocide is Israel’s crime, not Netanyahu’s alone",
+    "urduSummary": "By embracing Eisenkot’s government, world leaders are helping Israel whitewash the genocide in Gaza.",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/opinions/2026/12/16/genocide-is-israels-crime-not-netanyahus-alone?traffic_source=rss",
+    "pubDate": "2026-12-16T08:01:55.000Z",
+    "category": "world",
+    "imageUrl": null
+  },
+  {
+    "id": "https://www.aljazeera.com/?t=1797403391",
+    "originalTitle": "Thousands gather in Thailand for Queen Mother Sirikit’s funeral",
+    "urduTitle": "Thousands gather in Thailand for Queen Mother Sirikit’s funeral",
+    "urduSummary": "Sirikit's remains will be kept in the same final resting places as her husband - the Grand Palace and two royal temples.",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/16/thousands-gather-in-thailand-for-queen-mother-sirikits-cremation-rites?traffic_source=rss",
+    "pubDate": "2026-12-16T07:54:11.000Z",
+    "category": "world",
+    "imageUrl": null
+  },
+  {
     "id": "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko#0",
     "originalTitle": "Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20",
     "urduTitle": "Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20",
@@ -491,61 +546,6 @@
     "source": "BBC World",
     "link": "https://www.bbc.co.uk/news/articles/cxvg2mq375leo?at_medium=RSS&at_campaign=rss",
     "pubDate": "2026-12-10T13:44:50.000Z",
-    "category": "world",
-    "imageUrl": null
-  },
-  {
-    "id": "https://www.bbc.co.uk/news/articles/c59vw2yyp737o#0",
-    "originalTitle": "Subject of 'real-life Truman Show' says TV hoax left him angry and embarrassed",
-    "urduTitle": "Subject of 'real-life Truman Show' says TV hoax left him angry and embarrassed",
-    "urduSummary": "Danish comedian Rasmus Wallbridge was told he was the subject of a documentary but it was an elaborate prank.",
-    "source": "BBC World",
-    "link": "https://www.bbc.co.uk/news/articles/c59vw2yyp737o?at_medium=RSS&at_campaign=rss",
-    "pubDate": "2026-12-10T15:21:37.000Z",
-    "category": "world",
-    "imageUrl": null
-  },
-  {
-    "id": "https://www.bbc.co.uk/news/articles/c9m2jrd2re1lo#0",
-    "originalTitle": "FBI Director Kash Patel made unannounced Russia visit, US confirms",
-    "urduTitle": "FBI Director Kash Patel made unannounced Russia visit, US confirms",
-    "urduSummary": "Attorney General Todd Blanche confirms the visit after the sighting of a US plane in Moscow sparked rumours.",
-    "source": "BBC World",
-    "link": "https://www.bbc.co.uk/news/articles/c9m2jrd2re1lo?at_medium=RSS&at_campaign=rss",
-    "pubDate": "2026-12-10T11:20:41.000Z",
-    "category": "world",
-    "imageUrl": null
-  },
-  {
-    "id": "https://www.aljazeera.com/?t=1796920734",
-    "originalTitle": "Gulf economies signal ‘business as usual’ despite regional storm clouds",
-    "urduTitle": "Gulf economies signal ‘business as usual’ despite regional storm clouds",
-    "urduSummary": "Amid US-Israel-Iran war and regional tensions, GCC countries are not retreating, but recalibrating in 2027 budgets.",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/10/gulf-economies-signal-business-as-usual-despite-regional-storm-clouds?traffic_source=rss",
-    "pubDate": "2026-12-10T18:26:24.000Z",
-    "category": "world",
-    "imageUrl": null
-  },
-  {
-    "id": "https://www.aljazeera.com/?t=1796921747",
-    "originalTitle": "‘Gap is being filled’: Canada’s Carney to launch foreign spy service",
-    "urduTitle": "‘Gap is being filled’: Canada’s Carney to launch foreign spy service",
-    "urduSummary": "Prime minister says expanded intelligence on foreign diplomacy, trade will help Canada to determine its 'own destiny'.",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/10/gap-is-being-filled-canadas-carney-to-launch-foreign-spy-service?traffic_source=rss",
-    "pubDate": "2026-12-10T18:20:23.000Z",
-    "category": "world",
-    "imageUrl": null
-  },
-  {
-    "id": "https://www.aljazeera.com/?t=1796902434",
-    "originalTitle": "What happens if the UN is left without a leader?",
-    "urduTitle": "What happens if the UN is left without a leader?",
-    "urduSummary": "The deadlock over the next secretary-general risks turning a leadership vacuum into a source of political leverage.",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/opinions/2026/12/10/what-happens-if-the-un-is-left-without-a-leader?traffic_source=rss",
-    "pubDate": "2026-12-10T18:15:28.000Z",
     "category": "world",
     "imageUrl": null
   }
