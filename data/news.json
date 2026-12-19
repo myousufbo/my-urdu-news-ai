@@ -1,5 +1,60 @@
 [
   {
+    "id": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo#0",
+    "originalTitle": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+    "urduTitle": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+    "urduSummary": "Concern has been growing across Europe over Russian hybrid attacks against countries backing Ukraine.",
+    "source": "BBC World",
+    "link": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
+    "pubDate": "2026-12-19T16:20:25.000Z",
+    "category": "world",
+    "imageUrl": null
+  },
+  {
+    "id": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo#0",
+    "originalTitle": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
+    "urduTitle": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
+    "urduSummary": "Ukrainian officials have not released the name of the man they want to charge in absentia with terrorism offences.",
+    "source": "BBC World",
+    "link": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss",
+    "pubDate": "2026-12-19T15:59:59.000Z",
+    "category": "world",
+    "imageUrl": null
+  },
+  {
+    "id": "https://www.aljazeera.com/?t=1797687553",
+    "originalTitle": "Two killed by Israeli strike on southern Lebanon as UN peacekeepers to exit",
+    "urduTitle": "Two killed by Israeli strike on southern Lebanon as UN peacekeepers to exit",
+    "urduSummary": "The attack comes as UN peacekeepers prepare to leave southern Lebanon, where Israel continues to occupy territory.",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/19/two-killed-by-israeli-strike-on-southern-lebanon-as-un-peacekeepers-to-exit?traffic_source=rss",
+    "pubDate": "2026-12-19T15:45:05.000Z",
+    "category": "world",
+    "imageUrl": null
+  },
+  {
+    "id": "https://www.aljazeera.com/?t=1797692190",
+    "originalTitle": "Jerusalem Daily: Israel tightens grip on occupied West Bank",
+    "urduTitle": "Jerusalem Daily: Israel tightens grip on occupied West Bank",
+    "urduSummary": "Israeli forces launch a large-scale operation across the occupied West Bank, raiding towns and arresting Palestinians.",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/jerusalem-daily-israel-tightens-grip-on-occupied-west-bank?traffic_source=rss",
+    "pubDate": "2026-12-19T15:11:58.000Z",
+    "category": "world",
+    "imageUrl": null
+  },
+  {
+    "id": "https://www.aljazeera.com/?t=1797687877",
+    "originalTitle": "US soldier convicted over Nicolas Maduro Polymarket bets, acquitted on others",
+    "urduTitle": "US soldier convicted over Nicolas Maduro Polymarket bets, acquitted on others",
+    "urduSummary": "Gannon Van Dyke faces up to 20 years in prison for wire fraud, sentencing set for June 25 by federal judge.",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/19/us-soldier-convicted-over-nicolas-maduro-polymarket-bets-acquitted-on-others?traffic_source=rss",
+    "pubDate": "2026-12-19T15:11:18.000Z",
+    "category": "world",
+    "imageUrl": null
+  },
+  {
     "id": "https://www.bbc.co.uk/news/articles/c6y80857zv9no#0",
     "originalTitle": "Chinese premiere of Dune: Part Three cancelled",
     "urduTitle": "Chinese premiere of Dune: Part Three cancelled",
@@ -491,61 +546,6 @@
     "source": "Al Jazeera",
     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/17/india-and-eu-sign-trade-deal-covering-2-billion-people?traffic_source=rss",
     "pubDate": "2026-12-17T03:35:09.000Z",
-    "category": "world",
-    "imageUrl": null
-  },
-  {
-    "id": "https://www.aljazeera.com/?t=1797468777",
-    "originalTitle": "BBC to be funded by all UK households under reduced TV licence fee",
-    "urduTitle": "BBC to be funded by all UK households under reduced TV licence fee",
-    "urduSummary": "National Media Licence to cost 150 pounds ($192), replacing existing TV licence fee of 180 pounds ($230).",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/economy/2026/12/17/bbc-to-be-funded-by-all-uk-households-under-reduced-tv-licence-fee?traffic_source=rss",
-    "pubDate": "2026-12-17T03:20:44.000Z",
-    "category": "world",
-    "imageUrl": null
-  },
-  {
-    "id": "https://www.bbc.co.uk/news/articles/c6j9mkke711no#0",
-    "originalTitle": "Three UN peacekeepers killed by Israeli artillery in southern Syria, Nepal says",
-    "urduTitle": "Three UN peacekeepers killed by Israeli artillery in southern Syria, Nepal says",
-    "urduSummary": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN position in the Golan Heights.",
-    "source": "BBC World",
-    "link": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
-    "pubDate": "2026-12-16T19:24:43.000Z",
-    "category": "world",
-    "imageUrl": null
-  },
-  {
-    "id": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o#0",
-    "originalTitle": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
-    "urduTitle": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
-    "urduSummary": "Over 2,000 prisoners-of-war were swapped between Tuesday and Wednesday in Belarus - the largest exchange of its kind since the start of Russia's war.",
-    "source": "BBC World",
-    "link": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss",
-    "pubDate": "2026-12-16T14:22:58.000Z",
-    "category": "world",
-    "imageUrl": null
-  },
-  {
-    "id": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo#0",
-    "originalTitle": "US Supreme Court agrees to hear Trump's appeal in E Jean Carroll case",
-    "urduTitle": "US Supreme Court agrees to hear Trump's appeal in E Jean Carroll case",
-    "urduSummary": "The US president was ordered in 2024 to pay $83m (£66m) to writer E Jean Carroll for defaming her.",
-    "source": "BBC World",
-    "link": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss",
-    "pubDate": "2026-12-16T16:54:50.000Z",
-    "category": "world",
-    "imageUrl": null
-  },
-  {
-    "id": "https://www.aljazeera.com/?t=1797441589",
-    "originalTitle": "Israeli strike kills four UN peacekeepers in Syria: What we know",
-    "urduTitle": "Israeli strike kills four UN peacekeepers in Syria: What we know",
-    "urduSummary": "The deadly strike comes ahead of a UN Security Council vote on UNDOF’s mandate and poses a test for Israel’s government.",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/16/israeli-strike-kills-four-un-peacekeepers-in-syria-what-we-know?traffic_source=rss",
-    "pubDate": "2026-12-16T20:08:52.000Z",
     "category": "world",
     "imageUrl": null
   }
