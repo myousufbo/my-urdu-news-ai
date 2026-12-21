@@ -1,5 +1,38 @@
 [
   {
+    "id": "https://www.aljazeera.com/?t=1797822551",
+    "originalTitle": "The giant winter waves of Nazare, Portugal are back",
+    "urduTitle": "The giant winter waves of Nazare, Portugal are back",
+    "urduSummary": "Surfers from all over the world are battling massive waves off Portugal’s Nazare coast that could swell to 20 metres.",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/21/the-giant-winter-waves-of-nazare-portugal-are-back?traffic_source=rss",
+    "pubDate": "2026-12-21T03:19:13.000Z",
+    "category": "world",
+    "imageUrl": null
+  },
+  {
+    "id": "https://www.aljazeera.com/?t=1797816556",
+    "originalTitle": "Copper mine in Chile still spilling contaminated water into river",
+    "urduTitle": "Copper mine in Chile still spilling contaminated water into river",
+    "urduSummary": "Mine operator, UK-based Anglo American, blames the spill on increased water flow from snowmelt in the Andes.",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/21/copper-mine-in-chile-still-spilling-contaminated-water-into-river?traffic_source=rss",
+    "pubDate": "2026-12-21T03:15:23.000Z",
+    "category": "world",
+    "imageUrl": null
+  },
+  {
+    "id": "https://www.aljazeera.com/?t=1797812326",
+    "originalTitle": "OpenAI says it paused use of model after it began training ‘daughter’",
+    "urduTitle": "OpenAI says it paused use of model after it began training ‘daughter’",
+    "urduSummary": "ChatGPT creator says agents created by experimental model took steps to preserve 'self and collective identity'.",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/economy/2026/12/21/openai-says-it-paused-use-of-model-after-it-began-training-daughter?traffic_source=rss",
+    "pubDate": "2026-12-21T03:03:25.000Z",
+    "category": "world",
+    "imageUrl": null
+  },
+  {
     "id": "https://www.cnn.com/videos/tech/2024/06/15/mobile-phone-theft-on-the-rise.cnn",
     "originalTitle": "",
     "urduTitle": "",
@@ -513,39 +546,6 @@
     "source": "BBC World",
     "link": "https://www.bbc.co.uk/news/articles/cqdj11emnmpno?at_medium=RSS&at_campaign=rss",
     "pubDate": "2026-12-18T08:22:27.000Z",
-    "category": "world",
-    "imageUrl": null
-  },
-  {
-    "id": "https://www.bbc.co.uk/news/articles/cvglrr7804rro#0",
-    "originalTitle": "Ukraine strikes Russian bridge to Crimea, Moscow-installed official says",
-    "urduTitle": "Ukraine strikes Russian bridge to Crimea, Moscow-installed official says",
-    "urduSummary": "The extent of the damage is unclear, but the Russian-installed head of Crimea says traffic is suspended and emergency services are on the scene.",
-    "source": "BBC World",
-    "link": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
-    "pubDate": "2026-12-18T09:30:56.000Z",
-    "category": "world",
-    "imageUrl": null
-  },
-  {
-    "id": "https://www.cnn.com/videos/tech/2024/07/20/smr-clarke-on-summmer-2024-blackout.cnn",
-    "originalTitle": "",
-    "urduTitle": "",
-    "urduSummary": "Airlines, banks, casinos, package deliveries, and emergency services around the world are recovering today from what could be \"the largest tech outage in history.\" the root cause was not a foreign agent but linked back to a software update issued by a u-s based cybersecurity firm called \"Crowd Strike.\"  Could this have been avoided?",
-    "source": "CNN Tech",
-    "link": "https://www.cnn.com/videos/tech/2024/07/20/smr-clarke-on-summmer-2024-blackout.cnn",
-    "pubDate": "2026-12-18T10:14:51.470Z",
-    "category": "tech",
-    "imageUrl": null
-  },
-  {
-    "id": "https://www.aljazeera.com/?t=1797585687",
-    "originalTitle": "India mine blast exposes safety lapses as death toll climbs",
-    "urduTitle": "India mine blast exposes safety lapses as death toll climbs",
-    "urduSummary": "Six days after a coal mine explosion in eastern India, the death toll has risen to 42.",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/18/india-mine-blast-exposes-safety-lapses-as-death-toll-climbs?traffic_source=rss",
-    "pubDate": "2026-12-18T09:45:03.000Z",
     "category": "world",
     "imageUrl": null
   }
