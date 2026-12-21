@@ -1,5 +1,60 @@
 [
   {
+    "id": "https://www.bbc.co.uk/news/articles/cqrkkm5v2038o#0",
+    "originalTitle": "Ukrainians in 'tormented city' see life upended by Russian strikes",
+    "urduTitle": "Ukrainians in 'tormented city' see life upended by Russian strikes",
+    "urduSummary": "Zaporizhzhia is closer to the front line than any other major Ukrainian city, and has recently seen a sharp increase in deadly attacks.",
+    "source": "BBC World",
+    "link": "https://www.bbc.co.uk/news/articles/cqrkkm5v2038o?at_medium=RSS&at_campaign=rss",
+    "pubDate": "2026-12-21T18:35:49.000Z",
+    "category": "world",
+    "imageUrl": null
+  },
+  {
+    "id": "https://www.bbc.co.uk/news/articles/c9j3356xl2rno#0",
+    "originalTitle": "Large mosaic unearthed at school where Aristotle taught Alexander the Great",
+    "urduTitle": "Large mosaic unearthed at school where Aristotle taught Alexander the Great",
+    "urduSummary": "Greece's culture minister says the discovery is \"one of the most beautiful\" mosaics from the Classical era.",
+    "source": "BBC World",
+    "link": "https://www.bbc.co.uk/news/articles/c9j3356xl2rno?at_medium=RSS&at_campaign=rss",
+    "pubDate": "2026-12-21T17:59:27.000Z",
+    "category": "world",
+    "imageUrl": null
+  },
+  {
+    "id": "https://www.aljazeera.com/?t=1797872738",
+    "originalTitle": "US issues travel restrictions on four members of UK-based Palestine Action",
+    "urduTitle": "US issues travel restrictions on four members of UK-based Palestine Action",
+    "urduSummary": "Cofounder accuses US government of seeking to influence UK appeal of members of pro-Palestine group.",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/21/us-issues-travel-restrictions-on-four-members-of-uk-based-palestine-action?traffic_source=rss",
+    "pubDate": "2026-12-21T20:00:50.000Z",
+    "category": "world",
+    "imageUrl": null
+  },
+  {
+    "id": "https://www.aljazeera.com/?t=1797854811",
+    "originalTitle": "Survivors return to Sudan town amid allegations of RSF water poisoning",
+    "urduTitle": "Survivors return to Sudan town amid allegations of RSF water poisoning",
+    "urduSummary": "Investigations uncover evidence of deliberate water poisoning linked to deaths in Sudan’s al-Hilaliya.",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/features/2026/12/21/survivors-return-to-sudan-town-amid-allegations-of-rsf-water-poisoning?traffic_source=rss",
+    "pubDate": "2026-12-21T19:35:52.000Z",
+    "category": "world",
+    "imageUrl": null
+  },
+  {
+    "id": "https://www.aljazeera.com/?t=1797875847",
+    "originalTitle": "Will Benjamin Netanyahu be able to make a comeback?",
+    "urduTitle": "Will Benjamin Netanyahu be able to make a comeback?",
+    "urduSummary": "Israel’s former prime minister calls on supporters to demonstrate.",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/video/inside-story/2026/12/21/will-benjamin-netanyahu-be-able-to-make-a-comeback?traffic_source=rss",
+    "pubDate": "2026-12-21T18:41:17.000Z",
+    "category": "world",
+    "imageUrl": null
+  },
+  {
     "id": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo#0",
     "originalTitle": "China threatens 'measures' against US laws to restrict AI chip exports",
     "urduTitle": "China threatens 'measures' against US laws to restrict AI chip exports",
@@ -491,61 +546,6 @@
     "source": "Al Jazeera",
     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/secret-burial-sites-found-in-mexico-amid-outcry-over-missing?traffic_source=rss",
     "pubDate": "2026-12-19T03:06:36.000Z",
-    "category": "world",
-    "imageUrl": null
-  },
-  {
-    "id": "https://www.aljazeera.com/?t=1797640683",
-    "originalTitle": "Philippines’ ex-VP Duterte accepts removal, asks followers not to protest",
-    "urduTitle": "Philippines’ ex-VP Duterte accepts removal, asks followers not to protest",
-    "urduSummary": "Sara Duterte also claims her impeachment trial was rigged and says she will wait until next year to decide what to do.",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/19/philippines-ex-vp-duterte-accepts-removal-asks-followers-not-to-protest?traffic_source=rss",
-    "pubDate": "2026-12-19T02:44:29.000Z",
-    "category": "world",
-    "imageUrl": null
-  },
-  {
-    "id": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo#0",
-    "originalTitle": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
-    "urduTitle": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
-    "urduSummary": "The sentence followed an emotional day in court where Brian Thompson's family detailed their heartbreak and Mangione offered a detailed apology in the targeted killing.",
-    "source": "BBC World",
-    "link": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss",
-    "pubDate": "2026-12-18T22:41:40.000Z",
-    "category": "world",
-    "imageUrl": null
-  },
-  {
-    "id": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o#0",
-    "originalTitle": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster",
-    "urduTitle": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster",
-    "urduSummary": "Gannon Ken Van Dyke was acquitted on four other charges, including using confidential information unlawfully to bet on the Venezuelan leader's capture.",
-    "source": "BBC World",
-    "link": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&at_campaign=rss",
-    "pubDate": "2026-12-18T23:17:49.000Z",
-    "category": "world",
-    "imageUrl": null
-  },
-  {
-    "id": "https://www.aljazeera.com/?t=1797633830",
-    "originalTitle": "Mourners honour Brooklyn subway station assault victim “Jacky”",
-    "urduTitle": "Mourners honour Brooklyn subway station assault victim “Jacky”",
-    "urduSummary": "Mourners gathered at a Brooklyn funeral home to remember \"Jacky\" Liang Jie Cai, Chinese chef killed in a subway assault.",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/18/aje-onl-nf_mourners-honour-brooklyn-subway-assault-victim-181226?traffic_source=rss",
-    "pubDate": "2026-12-18T22:59:22.000Z",
-    "category": "world",
-    "imageUrl": null
-  },
-  {
-    "id": "https://www.aljazeera.com/?t=1797623375",
-    "originalTitle": "Cuba’s GDP collapses, US imposes new sanctions: What we know",
-    "urduTitle": "Cuba’s GDP collapses, US imposes new sanctions: What we know",
-    "urduSummary": "The US announced new sanctions targeting financial services, manufacturing and energy sectors in Cuba.",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news-analysis/2026/12/18/cubas-gdp-collapses-us-imposes-new-sanctions-what-we-know?traffic_source=rss",
-    "pubDate": "2026-12-18T22:43:57.000Z",
     "category": "world",
     "imageUrl": null
   }
