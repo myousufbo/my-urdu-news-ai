@@ -1,5 +1,82 @@
 [
   {
+    "id": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo#0",
+    "originalTitle": "China threatens 'measures' against US laws to restrict AI chip exports",
+    "urduTitle": "China threatens 'measures' against US laws to restrict AI chip exports",
+    "urduSummary": "The bills must still pass the House and be signed by US President Donald Trump before becoming law.",
+    "source": "BBC World",
+    "link": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
+    "pubDate": "2026-12-21T11:21:05.000Z",
+    "category": "world",
+    "imageUrl": null
+  },
+  {
+    "id": "https://www.bbc.co.uk/news/articles/c3y00rpvzy8yo#0",
+    "originalTitle": "Four Seasons singer Frankie Valli dies aged 92 ",
+    "urduTitle": "Four Seasons singer Frankie Valli dies aged 92 ",
+    "urduSummary": "The American singer rose to fame in the 60s and 70s and was known for hits such as Oh What a Night and Can't Take My Eyes Off You.",
+    "source": "BBC World",
+    "link": "https://www.bbc.co.uk/news/articles/c3y00rpvzy8yo?at_medium=RSS&at_campaign=rss",
+    "pubDate": "2026-12-21T05:35:00.000Z",
+    "category": "world",
+    "imageUrl": null
+  },
+  {
+    "id": "https://www.bbc.co.uk/news/articles/cvrllr2w18n0o#0",
+    "originalTitle": "European investigators to help Serbia establish cause of deadly explosion",
+    "urduTitle": "European investigators to help Serbia establish cause of deadly explosion",
+    "urduSummary": "A team from Eurojust will help local prosecutors compare suspected sabotage and drone attacks from elsewhere in Europe.",
+    "source": "BBC World",
+    "link": "https://www.bbc.co.uk/news/articles/cvrllr2w18n0o?at_medium=RSS&at_campaign=rss",
+    "pubDate": "2026-12-21T10:36:32.000Z",
+    "category": "world",
+    "imageUrl": null
+  },
+  {
+    "id": "https://www.cnn.com/videos/tech/2024/07/20/smr-clarke-on-summmer-2024-blackout.cnn",
+    "originalTitle": "",
+    "urduTitle": "",
+    "urduSummary": "Airlines, banks, casinos, package deliveries, and emergency services around the world are recovering today from what could be \"the largest tech outage in history.\" the root cause was not a foreign agent but linked back to a software update issued by a u-s based cybersecurity firm called \"Crowd Strike.\"  Could this have been avoided?",
+    "source": "CNN Tech",
+    "link": "https://www.cnn.com/videos/tech/2024/07/20/smr-clarke-on-summmer-2024-blackout.cnn",
+    "pubDate": "2026-12-21T11:26:38.970Z",
+    "category": "tech",
+    "imageUrl": null
+  },
+  {
+    "id": "https://www.aljazeera.com/?t=1797841348",
+    "originalTitle": "France’s Macron to visit peacekeepers as tension rises in Lebanon",
+    "urduTitle": "France’s Macron to visit peacekeepers as tension rises in Lebanon",
+    "urduSummary": "President's visit with UN force comes as tensions simmer between Lebanese government and Hezbollah.",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/21/frances-macron-to-visit-peacekeepers-as-tension-rises-in-lebanon?traffic_source=rss",
+    "pubDate": "2026-12-21T10:51:04.000Z",
+    "category": "world",
+    "imageUrl": null
+  },
+  {
+    "id": "https://www.aljazeera.com/?t=1797833818",
+    "originalTitle": "Russia’s Crimea crisis: How is Ukraine striking the Kerch Bridge again?",
+    "urduTitle": "Russia’s Crimea crisis: How is Ukraine striking the Kerch Bridge again?",
+    "urduSummary": "Bridge links Crimea to Russia by straddling the Kerch Strait, which divides the Sea of Azov from the Black Sea.",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/21/how-and-why-is-ukraine-striking-the-kerch-bridge-again?traffic_source=rss",
+    "pubDate": "2026-12-21T10:43:05.000Z",
+    "category": "world",
+    "imageUrl": null
+  },
+  {
+    "id": "https://www.aljazeera.com/?t=1797839546",
+    "originalTitle": "Thai authorities rescue 240 people, probe suspected trafficking network",
+    "urduTitle": "Thai authorities rescue 240 people, probe suspected trafficking network",
+    "urduSummary": "Police find migrants, including Bangladeshis and members of Rohingya community, held in detention camps on Thai islands.",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/21/thai-authorities-rescue-240-people-from-suspected-trafficking-network?traffic_source=rss",
+    "pubDate": "2026-12-21T10:35:35.000Z",
+    "category": "world",
+    "imageUrl": null
+  },
+  {
     "id": "https://www.aljazeera.com/?t=1797822551",
     "originalTitle": "The giant winter waves of Nazare, Portugal are back",
     "urduTitle": "The giant winter waves of Nazare, Portugal are back",
@@ -469,83 +546,6 @@
     "source": "Al Jazeera",
     "link": "https://www.aljazeera.com/news-analysis/2026/12/18/cubas-gdp-collapses-us-imposes-new-sanctions-what-we-know?traffic_source=rss",
     "pubDate": "2026-12-18T22:43:57.000Z",
-    "category": "world",
-    "imageUrl": null
-  },
-  {
-    "id": "https://www.aljazeera.com/?t=1796396021",
-    "originalTitle": "How UNESCO’s intangible heritage list became a political flashpoint",
-    "urduTitle": "How UNESCO’s intangible heritage list became a political flashpoint",
-    "urduSummary": "UNESCO set out to help communities pass down their traditions, but heritage listings routinely cause disputes.",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/features/2026/12/18/how-unescos-intangible-heritage-list-became-a-political-flashpoint?traffic_source=rss",
-    "pubDate": "2026-12-18T22:21:51.000Z",
-    "category": "world",
-    "imageUrl": null
-  },
-  {
-    "id": "https://www.bbc.co.uk/news/articles/cw05334vvlv8o#0",
-    "originalTitle": "Justin Timberlake tells documentary he was abused as a toddler",
-    "urduTitle": "Justin Timberlake tells documentary he was abused as a toddler",
-    "urduSummary": "A TV series about the pop star and actor says the abuse took place at a Baptist day care centre.",
-    "source": "BBC World",
-    "link": "https://www.bbc.co.uk/news/articles/cw05334vvlv8o?at_medium=RSS&at_campaign=rss",
-    "pubDate": "2026-12-18T12:49:23.000Z",
-    "category": "world",
-    "imageUrl": null
-  },
-  {
-    "id": "https://www.bbc.co.uk/news/articles/cm7022219kl4o#0",
-    "originalTitle": "German states back commission to assess possible ban on far-right AfD",
-    "urduTitle": "German states back commission to assess possible ban on far-right AfD",
-    "urduSummary": "Twelve of Germany's 16 states have backed the move to examine whether a ban on the AfD would be possible under the constitution.",
-    "source": "BBC World",
-    "link": "https://www.bbc.co.uk/news/articles/cm7022219kl4o?at_medium=RSS&at_campaign=rss",
-    "pubDate": "2026-12-18T15:51:58.000Z",
-    "category": "world",
-    "imageUrl": null
-  },
-  {
-    "id": "https://www.aljazeera.com/?t=1797607795",
-    "originalTitle": "Belgian forgery investigators seize thousands of artworks",
-    "urduTitle": "Belgian forgery investigators seize thousands of artworks",
-    "urduSummary": "Investigation focuses on counterfeits of works by Pablo Picasso, Claude Monet and Salvador Dali, among others.",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/18/belgian-forgery-investigators-seize-thousands-of-artworks?traffic_source=rss",
-    "pubDate": "2026-12-18T17:04:16.000Z",
-    "category": "world",
-    "imageUrl": null
-  },
-  {
-    "id": "https://www.aljazeera.com/?t=1797175350",
-    "originalTitle": "Shootout in Glenville: Uncovered",
-    "urduTitle": "Shootout in Glenville: Uncovered",
-    "urduSummary": "USA: Cleveland students probe a deadly 1968 shootout, uncover racism and injustice, and become activists for truth.",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/video/featured-documentaries/2026/12/18/shootout-in-glenville-uncovered?traffic_source=rss",
-    "pubDate": "2026-12-18T17:00:00.000Z",
-    "category": "world",
-    "imageUrl": null
-  },
-  {
-    "id": "https://www.aljazeera.com/?t=1797611546",
-    "originalTitle": "Israel returns Palestinian teenagers’ bodies after months of withholding",
-    "urduTitle": "Israel returns Palestinian teenagers’ bodies after months of withholding",
-    "urduSummary": "Palestinian families in the occupied West Bank have buried two teenagers after Israel returned their bodies.",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/18/18-12-sv-israel-returns-bodies-palestinian-teenagers-west-bank?traffic_source=rss",
-    "pubDate": "2026-12-18T16:35:11.000Z",
-    "category": "world",
-    "imageUrl": null
-  },
-  {
-    "id": "https://www.bbc.co.uk/news/articles/cqdj11emnmpno#0",
-    "originalTitle": "Extra counter-terror resources could not have prevented Bondi attack, antisemitism inquiry says",
-    "urduTitle": "Extra counter-terror resources could not have prevented Bondi attack, antisemitism inquiry says",
-    "urduSummary": "The royal commission was set up after two gunmen killed 15 people at a Jewish festival last December.",
-    "source": "BBC World",
-    "link": "https://www.bbc.co.uk/news/articles/cqdj11emnmpno?at_medium=RSS&at_campaign=rss",
-    "pubDate": "2026-12-18T08:22:27.000Z",
     "category": "world",
     "imageUrl": null
   }
