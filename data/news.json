@@ -1,5 +1,49 @@
 [
   {
+    "id": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o#0",
+    "originalTitle": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+    "urduTitle": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+    "urduSummary": "The European Commission criticised the bill saying it runs counter to shared goals of \"ensuring economic security\".",
+    "source": "BBC World",
+    "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+    "pubDate": "2026-12-22T01:35:15.000Z",
+    "category": "world",
+    "imageUrl": null
+  },
+  {
+    "id": "https://www.aljazeera.com/?t=1797906461",
+    "originalTitle": "Australia’s spy agency blames ‘opportunistic’ criminals for cyberattacks",
+    "urduTitle": "Australia’s spy agency blames ‘opportunistic’ criminals for cyberattacks",
+    "urduSummary": "Prime Minister Anthony Albanese vows to protect consumers and businesses, keep supply chains running.",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/22/australias-spy-agency-blames-opportunistic-criminals-for-cyberattacks?traffic_source=rss",
+    "pubDate": "2026-12-22T04:15:33.000Z",
+    "category": "world",
+    "imageUrl": null
+  },
+  {
+    "id": "https://www.aljazeera.com/?t=1797911788",
+    "originalTitle": "Palestinian man saves puppy after Israeli demolition",
+    "urduTitle": "Palestinian man saves puppy after Israeli demolition",
+    "urduSummary": "A Palestinian man rescued a puppy trapped under the rubble of a home demolished by Israel in the Occupied West Bank.",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/palestinian-man-saves-puppy-after-israeli-demolition?traffic_source=rss",
+    "pubDate": "2026-12-22T03:58:42.000Z",
+    "category": "world",
+    "imageUrl": null
+  },
+  {
+    "id": "https://www.aljazeera.com/?t=1797902601",
+    "originalTitle": "New York mass shooter convicted of hate crimes, may face death penalty",
+    "urduTitle": "New York mass shooter convicted of hate crimes, may face death penalty",
+    "urduSummary": "Jury finds Payton Gendron guilty of killing 10 Black people in the 2022 Buffalo supermarket attack.",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/22/new-york-mass-shooter-convicted-of-hate-crimes-may-face-death-penalty?traffic_source=rss",
+    "pubDate": "2026-12-22T03:40:06.000Z",
+    "category": "world",
+    "imageUrl": null
+  },
+  {
     "id": "https://www.bbc.co.uk/news/articles/cqrkkm5v2038o#0",
     "originalTitle": "Ukrainians in 'tormented city' see life upended by Russian strikes",
     "urduTitle": "Ukrainians in 'tormented city' see life upended by Russian strikes",
@@ -502,50 +546,6 @@
     "source": "Al Jazeera",
     "link": "https://www.aljazeera.com/news/2026/12/19/trump-threatens-to-pull-us-troops-from-south-korea-over-trade-deficit?traffic_source=rss",
     "pubDate": "2026-12-19T08:55:02.000Z",
-    "category": "world",
-    "imageUrl": null
-  },
-  {
-    "id": "https://www.aljazeera.com/?t=1797657658",
-    "originalTitle": "‘We need justice’: Families mourn Nepali soldiers killed by Israel in Syria",
-    "urduTitle": "‘We need justice’: Families mourn Nepali soldiers killed by Israel in Syria",
-    "urduSummary": "Relatives of four Nepali peacekeepers killed in Israeli attack on UN post in southern Syria demand accountability.",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/features/2026/12/19/we-need-justice-families-mourn-nepali-troops-killed-by-israel-in-syria?traffic_source=rss",
-    "pubDate": "2026-12-19T08:53:59.000Z",
-    "category": "world",
-    "imageUrl": null
-  },
-  {
-    "id": "https://www.aljazeera.com/?t=1797669525",
-    "originalTitle": "Israel launches large-scale ‘military operation’ in occupied West Bank",
-    "urduTitle": "Israel launches large-scale ‘military operation’ in occupied West Bank",
-    "urduSummary": "Israeli forces have launched raids across the occupied West Bank, disrupting life for over two million.",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/israel-launches-large-scale-military-operation-in-occupied-west-bank?traffic_source=rss",
-    "pubDate": "2026-12-19T08:41:21.000Z",
-    "category": "world",
-    "imageUrl": null
-  },
-  {
-    "id": "https://www.aljazeera.com/?t=1797647894",
-    "originalTitle": "Bolivian teachers clash with police at rally against education reforms",
-    "urduTitle": "Bolivian teachers clash with police at rally against education reforms",
-    "urduSummary": "Rural and urban teachers faced tear gas as they protested against reforms to decentralise education in Bolivia.",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/bolivian-teachers-clash-with-police-at-rally-against-education-reforms?traffic_source=rss",
-    "pubDate": "2026-12-19T03:16:04.000Z",
-    "category": "world",
-    "imageUrl": null
-  },
-  {
-    "id": "https://www.aljazeera.com/?t=1797649383",
-    "originalTitle": "Secret burial sites found in Mexico amid outcry over missing",
-    "urduTitle": "Secret burial sites found in Mexico amid outcry over missing",
-    "urduSummary": "Mexican authorities and relatives of missing people have located at least 10 burial sites in northern Mexico.",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/secret-burial-sites-found-in-mexico-amid-outcry-over-missing?traffic_source=rss",
-    "pubDate": "2026-12-19T03:06:36.000Z",
     "category": "world",
     "imageUrl": null
   }
