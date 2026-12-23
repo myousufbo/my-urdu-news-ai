@@ -1,5 +1,49 @@
 [
   {
+    "id": "https://www.bbc.co.uk/news/videos/cq988yn96773o#0",
+    "originalTitle": "SpaceX makes historic double catch of Starship rocket",
+    "urduTitle": "SpaceX makes historic double catch of Starship rocket",
+    "urduSummary": "The catch of Starship Flight 16's upper stage marks the first time both stages of an orbital rocket have been recovered.",
+    "source": "BBC World",
+    "link": "https://www.bbc.co.uk/news/videos/cq988yn96773o?at_medium=RSS&at_campaign=rss",
+    "pubDate": "2026-12-22T20:13:34.000Z",
+    "category": "world",
+    "imageUrl": null
+  },
+  {
+    "id": "https://www.aljazeera.com/?t=1797995287",
+    "originalTitle": "Plane’s dicey landing in Las Vegas",
+    "urduTitle": "Plane’s dicey landing in Las Vegas",
+    "urduSummary": "A United Airlines plane has had a near miss in Las Vegas as strong winds forced it to abort its landing.",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/planes-dicey-landing-in-las-vegas?traffic_source=rss",
+    "pubDate": "2026-12-23T03:10:49.000Z",
+    "category": "world",
+    "imageUrl": null
+  },
+  {
+    "id": "https://www.aljazeera.com/?t=1797989762",
+    "originalTitle": "UN says ‘exceptional’ El Nino will peak in January, then remain strong",
+    "urduTitle": "UN says ‘exceptional’ El Nino will peak in January, then remain strong",
+    "urduSummary": "WMO says 2026 is among the hottest years on record as El Nino strengthens, and warns that 2027 could be even hotter.",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/23/un-says-exceptional-el-nino-will-peak-in-january-then-remain-strong?traffic_source=rss",
+    "pubDate": "2026-12-23T02:55:49.000Z",
+    "category": "world",
+    "imageUrl": null
+  },
+  {
+    "id": "https://www.aljazeera.com/?t=1797985401",
+    "originalTitle": "Anthropic’s safety controls cannot stop rogue AI, report finds",
+    "urduTitle": "Anthropic’s safety controls cannot stop rogue AI, report finds",
+    "urduSummary": "AI agents had 'many straightforward opportunities' to subvert oversight, METR report says.",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/economy/2026/12/23/anthropics-safety-controls-insufficient-to-stop-rogue-ai-researchers-say?traffic_source=rss",
+    "pubDate": "2026-12-23T02:55:23.000Z",
+    "category": "world",
+    "imageUrl": null
+  },
+  {
     "id": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo#0",
     "originalTitle": "Trump confirms deal to sell historic building near White House to his library foundation",
     "urduTitle": "Trump confirms deal to sell historic building near White House to his library foundation",
@@ -503,50 +547,6 @@
     "link": "https://www.cnn.com/videos/tech/2024/04/06/smr-haidt-anxious-generation.cnn",
     "pubDate": "2026-12-20T03:14:22.375Z",
     "category": "tech",
-    "imageUrl": null
-  },
-  {
-    "id": "https://www.aljazeera.com/?t=1797606343",
-    "originalTitle": "Can a US military aircraft sale to Libya unite its rival forces?",
-    "urduTitle": "Can a US military aircraft sale to Libya unite its rival forces?",
-    "urduSummary": "Washington’s proposed $6bn package faces deep political divisions and competing foreign interests.",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news-analysis/2026/12/20/can-a-us-military-aircraft-sale-to-libya-unite-its-rival-forces?traffic_source=rss",
-    "pubDate": "2026-12-20T02:47:23.000Z",
-    "category": "world",
-    "imageUrl": null
-  },
-  {
-    "id": "https://www.aljazeera.com/?t=1797721889",
-    "originalTitle": "Thousands join Israel’s biggest protest yet against new government",
-    "urduTitle": "Thousands join Israel’s biggest protest yet against new government",
-    "urduSummary": "Police say 29 officers injured and more than 20 people arrested as demonstrators light bonfires and block a highway.",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/20/thousands-join-israels-biggest-protest-yet-against-new-government?traffic_source=rss",
-    "pubDate": "2026-12-20T02:13:56.000Z",
-    "category": "world",
-    "imageUrl": null
-  },
-  {
-    "id": "https://www.aljazeera.com/?t=1797730703",
-    "originalTitle": "13 year old Iranian girl invades pitch to hug favourite player",
-    "urduTitle": "13 year old Iranian girl invades pitch to hug favourite player",
-    "urduSummary": "Crowds have cheered a 13-year-old Iranian girl who ran onto a football pitch to hug her favourite player.",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/13-year-old-iranian-girl-invades-pitch-to-hug-favourite-player?traffic_source=rss",
-    "pubDate": "2026-12-20T01:41:09.000Z",
-    "category": "world",
-    "imageUrl": null
-  },
-  {
-    "id": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o#0",
-    "originalTitle": "Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel",
-    "urduTitle": "Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel",
-    "urduSummary": "The US Department of State says it will sell $7.8bn (£6.1bn) in weapons to four allies.",
-    "source": "BBC World",
-    "link": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o?at_medium=RSS&at_campaign=rss",
-    "pubDate": "2026-12-19T19:12:38.000Z",
-    "category": "world",
     "imageUrl": null
   }
 ]
