@@ -1,5 +1,49 @@
 [
   {
+    "id": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo#0",
+    "originalTitle": "At least 19 people killed in suicide bombing at Pakistan funeral",
+    "urduTitle": "At least 19 people killed in suicide bombing at Pakistan funeral",
+    "urduSummary": "Local media reports suggest the death toll from the explosion in the Khyber Pakhtunkhwa province may rise further.",
+    "source": "BBC World",
+    "link": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss",
+    "pubDate": "2026-12-24T15:31:12.000Z",
+    "category": "world",
+    "imageUrl": null
+  },
+  {
+    "id": "https://www.aljazeera.com/?t=1798144068",
+    "originalTitle": "Jerusalem Daily: Palestinians mark a muted Christmas Eve",
+    "urduTitle": "Jerusalem Daily: Palestinians mark a muted Christmas Eve",
+    "urduSummary": "Palestinians mark a muted Christmas Eve under occupation.",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/24/jerusalem-daily-palestinians-mark-a-muted-christmas-eve?traffic_source=rss",
+    "pubDate": "2026-12-24T20:30:39.000Z",
+    "category": "world",
+    "imageUrl": null
+  },
+  {
+    "id": "https://www.aljazeera.com/?t=1798131444",
+    "originalTitle": "Raging storm leaves more than 250,000 US homes powerless before Christmas",
+    "urduTitle": "Raging storm leaves more than 250,000 US homes powerless before Christmas",
+    "urduSummary": "Massive cross-country winter storm has hammered US power grid, grounding flights and snarling holiday travel nationwide.",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/24/raging-storm-leaves-more-than-250000-us-homes-powerless-before-christmas?traffic_source=rss",
+    "pubDate": "2026-12-24T20:24:59.000Z",
+    "category": "world",
+    "imageUrl": null
+  },
+  {
+    "id": "https://www.aljazeera.com/?t=1798138869",
+    "originalTitle": "Could temporary ceasefires lead to lasting peace in Ukraine?",
+    "urduTitle": "Could temporary ceasefires lead to lasting peace in Ukraine?",
+    "urduSummary": "Zelenskyy and EU call for short pauses to become long-term peace.",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/video/inside-story/2026/12/24/could-temporary-ceasefires-lead-to-lasting-peace-in-ukraine?traffic_source=rss",
+    "pubDate": "2026-12-24T20:19:29.000Z",
+    "category": "world",
+    "imageUrl": null
+  },
+  {
     "id": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno#0",
     "originalTitle": "Ukraine and European allies call for 48-hour truce to extend into January",
     "urduTitle": "Ukraine and European allies call for 48-hour truce to extend into January",
@@ -503,50 +547,6 @@
     "link": "https://www.aljazeera.com/video/inside-story/2026/12/21/will-benjamin-netanyahu-be-able-to-make-a-comeback?traffic_source=rss",
     "pubDate": "2026-12-21T18:41:17.000Z",
     "category": "world",
-    "imageUrl": null
-  },
-  {
-    "id": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo#0",
-    "originalTitle": "China threatens 'measures' against US laws to restrict AI chip exports",
-    "urduTitle": "China threatens 'measures' against US laws to restrict AI chip exports",
-    "urduSummary": "The bills must still pass the House and be signed by US President Donald Trump before becoming law.",
-    "source": "BBC World",
-    "link": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
-    "pubDate": "2026-12-21T11:21:05.000Z",
-    "category": "world",
-    "imageUrl": null
-  },
-  {
-    "id": "https://www.bbc.co.uk/news/articles/c3y00rpvzy8yo#0",
-    "originalTitle": "Four Seasons singer Frankie Valli dies aged 92 ",
-    "urduTitle": "Four Seasons singer Frankie Valli dies aged 92 ",
-    "urduSummary": "The American singer rose to fame in the 60s and 70s and was known for hits such as Oh What a Night and Can't Take My Eyes Off You.",
-    "source": "BBC World",
-    "link": "https://www.bbc.co.uk/news/articles/c3y00rpvzy8yo?at_medium=RSS&at_campaign=rss",
-    "pubDate": "2026-12-21T05:35:00.000Z",
-    "category": "world",
-    "imageUrl": null
-  },
-  {
-    "id": "https://www.bbc.co.uk/news/articles/cvrllr2w18n0o#0",
-    "originalTitle": "European investigators to help Serbia establish cause of deadly explosion",
-    "urduTitle": "European investigators to help Serbia establish cause of deadly explosion",
-    "urduSummary": "A team from Eurojust will help local prosecutors compare suspected sabotage and drone attacks from elsewhere in Europe.",
-    "source": "BBC World",
-    "link": "https://www.bbc.co.uk/news/articles/cvrllr2w18n0o?at_medium=RSS&at_campaign=rss",
-    "pubDate": "2026-12-21T10:36:32.000Z",
-    "category": "world",
-    "imageUrl": null
-  },
-  {
-    "id": "https://www.cnn.com/videos/tech/2024/07/20/smr-clarke-on-summmer-2024-blackout.cnn",
-    "originalTitle": "",
-    "urduTitle": "",
-    "urduSummary": "Airlines, banks, casinos, package deliveries, and emergency services around the world are recovering today from what could be \"the largest tech outage in history.\" the root cause was not a foreign agent but linked back to a software update issued by a u-s based cybersecurity firm called \"Crowd Strike.\"  Could this have been avoided?",
-    "source": "CNN Tech",
-    "link": "https://www.cnn.com/videos/tech/2024/07/20/smr-clarke-on-summmer-2024-blackout.cnn",
-    "pubDate": "2026-12-21T11:26:38.970Z",
-    "category": "tech",
     "imageUrl": null
   }
 ]
