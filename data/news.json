@@ -1,5 +1,49 @@
 [
   {
+    "id": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo#0",
+    "originalTitle": "Scores injured as Pro-Netanyahu protesters clash with Israeli police",
+    "urduTitle": "Scores injured as Pro-Netanyahu protesters clash with Israeli police",
+    "urduSummary": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.",
+    "source": "BBC World",
+    "link": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
+    "pubDate": "2026-12-27T00:40:13.000Z",
+    "category": "world",
+    "imageUrl": null
+  },
+  {
+    "id": "https://www.aljazeera.com/?t=1798341602",
+    "originalTitle": "Israeli strike targeting Hezbollah commander threatens “fragile” truce",
+    "urduTitle": "Israeli strike targeting Hezbollah commander threatens “fragile” truce",
+    "urduSummary": "An Israeli strike targeting Hezbollah commander Bilal Abu Issa threatens to break Lebanon’s fragile truce.",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/israeli-strike-targeting-hezbollah-commander-threatens-fragile-truce-2?traffic_source=rss",
+    "pubDate": "2026-12-27T03:21:40.000Z",
+    "category": "world",
+    "imageUrl": null
+  },
+  {
+    "id": "https://www.aljazeera.com/?t=1798327487",
+    "originalTitle": "Israel says Hezbollah’s chief of staff targeted in strike near Beirut",
+    "urduTitle": "Israel says Hezbollah’s chief of staff targeted in strike near Beirut",
+    "urduSummary": "The attack on Bilal Abu Issa was 'to remove an immediate threat', Israeli military says.",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/27/israel-says-hezbollahs-chief-of-staff-targeted-in-strike-near-beirut?traffic_source=rss",
+    "pubDate": "2026-12-27T03:11:59.000Z",
+    "category": "world",
+    "imageUrl": null
+  },
+  {
+    "id": "https://www.aljazeera.com/?t=1798297499",
+    "originalTitle": "Could Sudan’s eastern front trigger a wider regional conflict?",
+    "urduTitle": "Could Sudan’s eastern front trigger a wider regional conflict?",
+    "urduSummary": "Border clashes raise fears that Sudan’s war could draw Ethiopia and other regional powers into a wider confrontation.",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/27/could-sudans-eastern-front-trigger-a-wider-regional-conflict?traffic_source=rss",
+    "pubDate": "2026-12-27T02:30:37.000Z",
+    "category": "world",
+    "imageUrl": null
+  },
+  {
     "id": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o#0",
     "originalTitle": "Hezbollah's top military commander targeted in air strike, Israel says",
     "urduTitle": "Hezbollah's top military commander targeted in air strike, Israel says",
@@ -503,50 +547,6 @@
     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/24/trump-signs-1-4-trillion-farm-bill-into-law?traffic_source=rss",
     "pubDate": "2026-12-24T03:43:41.000Z",
     "category": "world",
-    "imageUrl": null
-  },
-  {
-    "id": "https://www.aljazeera.com/?t=1798082561",
-    "originalTitle": "Bolivia floods destroy homes as El Nino brings heavy rains",
-    "urduTitle": "Bolivia floods destroy homes as El Nino brings heavy rains",
-    "urduSummary": "Residents in Bolivia's La Joya community are searching through mud and debris after a river overflowed.",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/24/24-12-msv-bolivia-floods-el-nino-la-joya?traffic_source=rss",
-    "pubDate": "2026-12-24T03:25:47.000Z",
-    "category": "world",
-    "imageUrl": null
-  },
-  {
-    "id": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o#0",
-    "originalTitle": "Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96",
-    "urduTitle": "Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96",
-    "urduSummary": "Arnold Schwarzenegger is among the stars paying tribute to the acclaimed actor and director.",
-    "source": "BBC World",
-    "link": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o?at_medium=RSS&at_campaign=rss",
-    "pubDate": "2026-12-23T16:02:19.000Z",
-    "category": "world",
-    "imageUrl": null
-  },
-  {
-    "id": "https://www.bbc.co.uk/news/articles/cme33zrnk2ero#0",
-    "originalTitle": "Hezbollah supporters disrupt Beirut airport access as protests intensify",
-    "urduTitle": "Hezbollah supporters disrupt Beirut airport access as protests intensify",
-    "urduSummary": "Protesters in Beirut block roads, disrupting access to the city's airport, as demonstrations against the disarmament of Hezbollah intensify.",
-    "source": "BBC World",
-    "link": "https://www.bbc.co.uk/news/articles/cme33zrnk2ero?at_medium=RSS&at_campaign=rss",
-    "pubDate": "2026-12-23T16:56:28.000Z",
-    "category": "world",
-    "imageUrl": null
-  },
-  {
-    "id": "https://www.cnn.com/videos/tech/2024/04/06/smr-haidt-anxious-generation.cnn",
-    "originalTitle": "",
-    "urduTitle": "",
-    "urduSummary": "\"Human beings had a play-based childhood from time immemorial,\" says author Jonathan Haidt. What caused teen mental health decline is \"between 2010 and 2015, phones, screens come sweeping in...The most important thing that parents can do is delay the age at which their child gets immersed in internet culture.\"",
-    "source": "CNN Tech",
-    "link": "https://www.cnn.com/videos/tech/2024/04/06/smr-haidt-anxious-generation.cnn",
-    "pubDate": "2026-12-23T20:59:55.226Z",
-    "category": "tech",
     "imageUrl": null
   }
 ]
