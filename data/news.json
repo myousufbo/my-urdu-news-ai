@@ -1,5 +1,60 @@
 [
   {
+    "id": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo#0",
+    "originalTitle": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
+    "urduTitle": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
+    "urduSummary": "UN ambassador Mike Waltz's remarks come as speculation grows that the US is considering taking military action against its Caribbean neighbour.",
+    "source": "BBC World",
+    "link": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss",
+    "pubDate": "2026-12-27T08:33:11.000Z",
+    "category": "world",
+    "imageUrl": null
+  },
+  {
+    "id": "https://www.cnn.com/videos/tech/2024/04/06/smr-haidt-anxious-generation.cnn",
+    "originalTitle": "",
+    "urduTitle": "",
+    "urduSummary": "\"Human beings had a play-based childhood from time immemorial,\" says author Jonathan Haidt. What caused teen mental health decline is \"between 2010 and 2015, phones, screens come sweeping in...The most important thing that parents can do is delay the age at which their child gets immersed in internet culture.\"",
+    "source": "CNN Tech",
+    "link": "https://www.cnn.com/videos/tech/2024/04/06/smr-haidt-anxious-generation.cnn",
+    "pubDate": "2026-12-27T10:54:23.600Z",
+    "category": "tech",
+    "imageUrl": null
+  },
+  {
+    "id": "https://www.aljazeera.com/?t=1798367329",
+    "originalTitle": "Fire engulfs retirement home in Brazil, killing more than a dozen residents",
+    "urduTitle": "Fire engulfs retirement home in Brazil, killing more than a dozen residents",
+    "urduSummary": "A fire broke out at a retirement home in southern Brazil on Christmas Day, killing at least 14 people.",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/fire-engulfs-retirement-home-in-brazil-killing-more-than-a-dozen-residents?traffic_source=rss",
+    "pubDate": "2026-12-27T10:33:45.000Z",
+    "category": "world",
+    "imageUrl": null
+  },
+  {
+    "id": "https://www.aljazeera.com/?t=1798358125",
+    "originalTitle": "Cuba approves homegrown Alzheimer’s drug",
+    "urduTitle": "Cuba approves homegrown Alzheimer’s drug",
+    "urduSummary": "NeuralCIM is approved as health system struggles under US fuel blockade.",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/27/cuba-approves-homegrown-alzheimers-drug?traffic_source=rss",
+    "pubDate": "2026-12-27T10:14:17.000Z",
+    "category": "world",
+    "imageUrl": null
+  },
+  {
+    "id": "https://www.aljazeera.com/?t=1798357963",
+    "originalTitle": "Yemen gov’t forces launch air raids on Houthi targets in several provinces",
+    "urduTitle": "Yemen gov’t forces launch air raids on Houthi targets in several provinces",
+    "urduSummary": "Yemeni forces, backed by the Saudi coalition, claim a series of attacks on Houthi targets.",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/27/yemen-govt-forces-launch-air-raids-on-houthi-targets-in-several-provinces?traffic_source=rss",
+    "pubDate": "2026-12-27T09:41:08.000Z",
+    "category": "world",
+    "imageUrl": null
+  },
+  {
     "id": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo#0",
     "originalTitle": "Scores injured as Pro-Netanyahu protesters clash with Israeli police",
     "urduTitle": "Scores injured as Pro-Netanyahu protesters clash with Israeli police",
@@ -491,61 +546,6 @@
     "source": "Al Jazeera",
     "link": "https://www.aljazeera.com/sports/2026/12/24/man-city-arsenal-footballers-top-list-of-most-matches-and-minutes-in-2026?traffic_source=rss",
     "pubDate": "2026-12-24T14:47:19.000Z",
-    "category": "world",
-    "imageUrl": null
-  },
-  {
-    "id": "https://www.aljazeera.com/?t=1798098742",
-    "originalTitle": "Turkiye drops S-400s for F-35s: Is Russia losing the global arms market?",
-    "urduTitle": "Turkiye drops S-400s for F-35s: Is Russia losing the global arms market?",
-    "urduSummary": "Ankara edges closer to rejoining the F-35 programme, provided it relinquishes ownership of its Russian defence systems.",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/24/turkiye-drops-s-400s-for-f-35s-is-russia-losing-the-global-arms-market?traffic_source=rss",
-    "pubDate": "2026-12-24T14:39:19.000Z",
-    "category": "world",
-    "imageUrl": null
-  },
-  {
-    "id": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o#0",
-    "originalTitle": "US and China agree to extend trade truce by six months",
-    "urduTitle": "US and China agree to extend trade truce by six months",
-    "urduSummary": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
-    "source": "BBC World",
-    "link": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
-    "pubDate": "2026-12-24T00:39:29.000Z",
-    "category": "world",
-    "imageUrl": null
-  },
-  {
-    "id": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo#0",
-    "originalTitle": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
-    "urduTitle": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
-    "urduSummary": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity.",
-    "source": "BBC World",
-    "link": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
-    "pubDate": "2026-12-23T23:54:02.000Z",
-    "category": "world",
-    "imageUrl": null
-  },
-  {
-    "id": "https://www.aljazeera.com/?t=1798066431",
-    "originalTitle": "Finland shoots down flying object, probes suspected airspace violation",
-    "urduTitle": "Finland shoots down flying object, probes suspected airspace violation",
-    "urduSummary": "Authorities launch probe into suspected territorial violation after shooting down a possible drone or missile.",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/24/finland-shoots-down-flying-object-probes-suspected-airspace-violation?traffic_source=rss",
-    "pubDate": "2026-12-24T03:46:57.000Z",
-    "category": "world",
-    "imageUrl": null
-  },
-  {
-    "id": "https://www.aljazeera.com/?t=1798083728",
-    "originalTitle": "Trump signs $1.4 trillion farm bill into law",
-    "urduTitle": "Trump signs $1.4 trillion farm bill into law",
-    "urduSummary": "US President Donald Trump signed a nearly $1.4 trillion farm bill into law.",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/24/trump-signs-1-4-trillion-farm-bill-into-law?traffic_source=rss",
-    "pubDate": "2026-12-24T03:43:41.000Z",
     "category": "world",
     "imageUrl": null
   }
