@@ -1,5 +1,49 @@
 [
   {
+    "id": "https://www.bbc.co.uk/news/articles/c68jj8vmkvpko#0",
+    "originalTitle": "Hasina's foiled homecoming tests India's gamble on Bangladesh",
+    "urduTitle": "Hasina's foiled homecoming tests India's gamble on Bangladesh",
+    "urduSummary": "Hasina’s failed homecoming exposes India’s risky bet on the Awami League and strains ties with Dhaka.",
+    "source": "BBC World",
+    "link": "https://www.bbc.co.uk/news/articles/c68jj8vmkvpko?at_medium=RSS&at_campaign=rss",
+    "pubDate": "2026-12-29T00:02:30.000Z",
+    "category": "world",
+    "imageUrl": null
+  },
+  {
+    "id": "https://www.aljazeera.com/?t=1798501850",
+    "originalTitle": "Thousands flee Sudan border fighting as Ethiopia tensions rise",
+    "urduTitle": "Thousands flee Sudan border fighting as Ethiopia tensions rise",
+    "urduSummary": "UN chief warns of 'devastating consequences' if Sudan, Ethiopia and regional powers fail to end hostilities.",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/29/thousands-flee-sudan-border-fighting-as-ethiopia-tensions-rise?traffic_source=rss",
+    "pubDate": "2026-12-29T02:11:39.000Z",
+    "category": "world",
+    "imageUrl": null
+  },
+  {
+    "id": "https://www.aljazeera.com/?t=1798509241",
+    "originalTitle": "Eastern Libya’s new military commander Saddam Haftar takes oath",
+    "urduTitle": "Eastern Libya’s new military commander Saddam Haftar takes oath",
+    "urduSummary": "Eastern Libya’s new military commander Saddam Haftar takes oath",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/29/eastern-libyas-new-military-commander-saddam-haftar-takes-oath?traffic_source=rss",
+    "pubDate": "2026-12-29T01:57:06.000Z",
+    "category": "world",
+    "imageUrl": null
+  },
+  {
+    "id": "https://www.aljazeera.com/?t=1798499694",
+    "originalTitle": "What does the US stand to gain from attacking Cuba?",
+    "urduTitle": "What does the US stand to gain from attacking Cuba?",
+    "urduSummary": "Experts question Trump’s security rationale, pointing instead to US political and economic interests in Cuba.",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/29/what-does-the-us-stand-to-gain-from-attacking-cuba?traffic_source=rss",
+    "pubDate": "2026-12-29T01:54:56.000Z",
+    "category": "world",
+    "imageUrl": null
+  },
+  {
     "id": "https://www.bbc.co.uk/news/articles/cm755z9y31plo#0",
     "originalTitle": "Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh",
     "urduTitle": "Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh",
@@ -502,50 +546,6 @@
     "source": "Al Jazeera",
     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/26-12-reported-shamahi-desantis?traffic_source=rss",
     "pubDate": "2026-12-26T03:39:42.000Z",
-    "category": "world",
-    "imageUrl": null
-  },
-  {
-    "id": "https://www.aljazeera.com/?t=1798244730",
-    "originalTitle": "17 dead in Ecuador after El Nino-linked floods and landslides",
-    "urduTitle": "17 dead in Ecuador after El Nino-linked floods and landslides",
-    "urduSummary": "Ecuadorian minister says the deaths occurred in two cantons in Esmeraldas province.",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/26/17-dead-in-ecuador-after-el-nino-linked-floods-and-landslides?traffic_source=rss",
-    "pubDate": "2026-12-26T03:31:11.000Z",
-    "category": "world",
-    "imageUrl": null
-  },
-  {
-    "id": "https://www.aljazeera.com/?t=1798229092",
-    "originalTitle": "Ukrainians fear renewed attacks as Christmas ceasefire ends",
-    "urduTitle": "Ukrainians fear renewed attacks as Christmas ceasefire ends",
-    "urduSummary": "Christmas brought a brief US-brokered pause in fighting in Ukraine’s major cities.",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/ukrainians-fear-renewed-attacks-as-christmas-ceasefire-ends?traffic_source=rss",
-    "pubDate": "2026-12-25T20:18:38.000Z",
-    "category": "world",
-    "imageUrl": null
-  },
-  {
-    "id": "https://www.aljazeera.com/?t=1798198722",
-    "originalTitle": "As Trump again threatens Iran, what are the war’s prospects in 2027?",
-    "urduTitle": "As Trump again threatens Iran, what are the war’s prospects in 2027?",
-    "urduSummary": "A likely breakthrough in diplomacy and more negative impacts on global energy trade are some of the predictions.",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/25/as-trump-again-threatens-iran-what-are-the-wars-prospects-in-2027?traffic_source=rss",
-    "pubDate": "2026-12-25T20:12:52.000Z",
-    "category": "world",
-    "imageUrl": null
-  },
-  {
-    "id": "https://www.aljazeera.com/?t=1798227669",
-    "originalTitle": "Pakistan shuts Al Jazeera bureau in Islamabad",
-    "urduTitle": "Pakistan shuts Al Jazeera bureau in Islamabad",
-    "urduSummary": "CCTV captures security officials taking part in the closure of Al Jazeera’s Islamabad bureau.",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/pakistan-shuts-al-jazeera-bureau-in-islamabad?traffic_source=rss",
-    "pubDate": "2026-12-25T19:45:43.000Z",
     "category": "world",
     "imageUrl": null
   }
