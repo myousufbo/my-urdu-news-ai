@@ -1,5 +1,49 @@
 [
   {
+    "id": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo#0",
+    "originalTitle": "Google says cutting-edge AI code stolen in Christmas hack",
+    "urduTitle": "Google says cutting-edge AI code stolen in Christmas hack",
+    "urduSummary": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
+    "source": "BBC World",
+    "link": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
+    "pubDate": "2026-12-30T10:47:35.000Z",
+    "category": "world",
+    "imageUrl": null
+  },
+  {
+    "id": "https://www.aljazeera.com/?t=1798623099",
+    "originalTitle": "Bangladesh launches security crackdown after Sheikh Hasina’s failed return",
+    "urduTitle": "Bangladesh launches security crackdown after Sheikh Hasina’s failed return",
+    "urduSummary": "Authorities say the operation is aimed at eliminating 'terrorism' after former PM's attempted return triggered violence.",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/30/bangladesh-launches-security-crackdown-after-sheikh-hasinas-failed-return?traffic_source=rss",
+    "pubDate": "2026-12-30T10:53:25.000Z",
+    "category": "world",
+    "imageUrl": null
+  },
+  {
+    "id": "https://www.aljazeera.com/?t=1798621268",
+    "originalTitle": "Why Iran has warned South Korea over naval operations near Hormuz",
+    "urduTitle": "Why Iran has warned South Korea over naval operations near Hormuz",
+    "urduSummary": "Iran warns that South Korea will face 'consequences' for expanding naval operations to areas nearer its shores.",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2026/12/30/why-iran-has-warned-south-korea-over-naval-operations-near-hormuz?traffic_source=rss",
+    "pubDate": "2026-12-30T10:49:17.000Z",
+    "category": "world",
+    "imageUrl": null
+  },
+  {
+    "id": "https://www.aljazeera.com/?t=1798625116",
+    "originalTitle": "Amsterdam protesters condemn US military strikes on Cuba",
+    "urduTitle": "Amsterdam protesters condemn US military strikes on Cuba",
+    "urduSummary": "Amsterdam became the latest city to see protests against US military intervention in Cuba",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/30/amsterdam-protesters-condemn-us-military-strikes-on-cuba?traffic_source=rss",
+    "pubDate": "2026-12-30T10:15:46.000Z",
+    "category": "world",
+    "imageUrl": null
+  },
+  {
     "id": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo#0",
     "originalTitle": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
     "urduTitle": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
@@ -502,50 +546,6 @@
     "source": "Al Jazeera",
     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/israeli-strike-targeting-hezbollah-commander-threatens-fragile-truce-2?traffic_source=rss",
     "pubDate": "2026-12-27T03:21:40.000Z",
-    "category": "world",
-    "imageUrl": null
-  },
-  {
-    "id": "https://www.aljazeera.com/?t=1798327487",
-    "originalTitle": "Israel says Hezbollah’s chief of staff targeted in strike near Beirut",
-    "urduTitle": "Israel says Hezbollah’s chief of staff targeted in strike near Beirut",
-    "urduSummary": "The attack on Bilal Abu Issa was 'to remove an immediate threat', Israeli military says.",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/27/israel-says-hezbollahs-chief-of-staff-targeted-in-strike-near-beirut?traffic_source=rss",
-    "pubDate": "2026-12-27T03:11:59.000Z",
-    "category": "world",
-    "imageUrl": null
-  },
-  {
-    "id": "https://www.aljazeera.com/?t=1798297499",
-    "originalTitle": "Could Sudan’s eastern front trigger a wider regional conflict?",
-    "urduTitle": "Could Sudan’s eastern front trigger a wider regional conflict?",
-    "urduSummary": "Border clashes raise fears that Sudan’s war could draw Ethiopia and other regional powers into a wider confrontation.",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/27/could-sudans-eastern-front-trigger-a-wider-regional-conflict?traffic_source=rss",
-    "pubDate": "2026-12-27T02:30:37.000Z",
-    "category": "world",
-    "imageUrl": null
-  },
-  {
-    "id": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o#0",
-    "originalTitle": "Hezbollah's top military commander targeted in air strike, Israel says",
-    "urduTitle": "Hezbollah's top military commander targeted in air strike, Israel says",
-    "urduSummary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
-    "source": "BBC World",
-    "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
-    "pubDate": "2026-12-26T21:38:10.000Z",
-    "category": "world",
-    "imageUrl": null
-  },
-  {
-    "id": "https://www.aljazeera.com/?t=1798319013",
-    "originalTitle": "How Europe’s security organisation narrowly avoided a breakdown",
-    "urduTitle": "How Europe’s security organisation narrowly avoided a breakdown",
-    "urduSummary": "An eleventh-hour diplomatic compromise in Vienna has pulled the OSCE back from the brink of institutional paralysis.",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/26/how-europes-security-organisation-narrowly-avoided-a-breakdown?traffic_source=rss",
-    "pubDate": "2026-12-26T23:05:52.000Z",
     "category": "world",
     "imageUrl": null
   }
