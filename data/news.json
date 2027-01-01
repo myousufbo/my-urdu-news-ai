@@ -1,5 +1,71 @@
 [
   {
+    "id": "https://www.bbc.co.uk/news/articles/cw0778394981o#0",
+    "originalTitle": "More than 40 dead and dozens missing in Kashmir avalanche that buried village",
+    "urduTitle": "More than 40 dead and dozens missing in Kashmir avalanche that buried village",
+    "urduSummary": "The death toll is expected to go up as rescue operations continue at the remote village in Indian-administered Kashmir.",
+    "source": "BBC World",
+    "link": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
+    "pubDate": "2027-01-01T11:53:42.000Z",
+    "category": "world",
+    "imageUrl": null
+  },
+  {
+    "id": "https://www.bbc.co.uk/news/articles/ckeqqr4qwpv7o#0",
+    "originalTitle": "'Nothing imminent' planned against Iran, Trump says after reports he was weighing strikes",
+    "urduTitle": "'Nothing imminent' planned against Iran, Trump says after reports he was weighing strikes",
+    "urduSummary": "President Trump accuses Iran of \"misbehaving\" after Tehran said it was \"locked and loaded\" to confront any new aggression.",
+    "source": "BBC World",
+    "link": "https://www.bbc.co.uk/news/articles/ckeqqr4qwpv7o?at_medium=RSS&at_campaign=rss",
+    "pubDate": "2027-01-01T06:13:43.000Z",
+    "category": "world",
+    "imageUrl": null
+  },
+  {
+    "id": "https://www.cnn.com/videos/tech/2024/07/20/smr-clarke-on-summmer-2024-blackout.cnn",
+    "originalTitle": "",
+    "urduTitle": "",
+    "urduSummary": "Airlines, banks, casinos, package deliveries, and emergency services around the world are recovering today from what could be \"the largest tech outage in history.\" the root cause was not a foreign agent but linked back to a software update issued by a u-s based cybersecurity firm called \"Crowd Strike.\"  Could this have been avoided?",
+    "source": "CNN Tech",
+    "link": "https://www.cnn.com/videos/tech/2024/07/20/smr-clarke-on-summmer-2024-blackout.cnn",
+    "pubDate": "2027-01-01T12:02:40.314Z",
+    "category": "tech",
+    "imageUrl": null
+  },
+  {
+    "id": "https://www.aljazeera.com/?t=1798804710",
+    "originalTitle": "Indian-administered Kashmir mourns avalanche victims",
+    "urduTitle": "Indian-administered Kashmir mourns avalanche victims",
+    "urduSummary": "People in Indian-administered Kashmir have offered funeral prayers for victims of a devastating avalanche that killed at",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/01-01-msv-gurez-avalanche-kashmir-rescue?traffic_source=rss",
+    "pubDate": "2027-01-01T12:01:22.000Z",
+    "category": "world",
+    "imageUrl": null
+  },
+  {
+    "id": "https://www.aljazeera.com/?t=1798795654",
+    "originalTitle": "Ethiopia’s elusive quest for regional hegemony",
+    "urduTitle": "Ethiopia’s elusive quest for regional hegemony",
+    "urduSummary": "In aligning itself with the UAE against Sudan, Ethiopia is betraying a proud history of resistance to imperialism.",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/opinions/2027/1/1/ethiopias-elusive-quest-for-regional-hegemony?traffic_source=rss",
+    "pubDate": "2027-01-01T11:59:41.000Z",
+    "category": "world",
+    "imageUrl": null
+  },
+  {
+    "id": "https://www.aljazeera.com/?t=1798799360",
+    "originalTitle": "At least 4 killed in flash flooding on Indonesia’s Sulawesi",
+    "urduTitle": "At least 4 killed in flash flooding on Indonesia’s Sulawesi",
+    "urduSummary": "Search and rescue teams continue looking for 13 missing residents, official says.",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2027/1/1/at-least-4-killed-in-flash-flooding-on-indonesias-sulawesi?traffic_source=rss",
+    "pubDate": "2027-01-01T11:50:58.000Z",
+    "category": "world",
+    "imageUrl": null
+  },
+  {
     "id": "https://www.bbc.co.uk/news/articles/cxr556j571y1o#0",
     "originalTitle": "Trump raises US auto tariffs on Canada in trade war escalation",
     "urduTitle": "Trump raises US auto tariffs on Canada in trade war escalation",
@@ -480,72 +546,6 @@
     "source": "Al Jazeera",
     "link": "https://www.aljazeera.com/news/2026/12/29/gaza-tents-flooded-as-officials-warn-storm-poses-extreme-danger?traffic_source=rss",
     "pubDate": "2026-12-29T10:59:24.000Z",
-    "category": "world",
-    "imageUrl": null
-  },
-  {
-    "id": "https://www.aljazeera.com/?t=1798535042",
-    "originalTitle": "The Cuba attack: A desperate attempt to distract",
-    "urduTitle": "The Cuba attack: A desperate attempt to distract",
-    "urduSummary": "Striking an embargoed island cannot make dismal approval ratings, the Iran debacle and the Epstein files go away.",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/opinions/2026/12/29/the-cuba-attack-a-desperate-attempt-to-distract?traffic_source=rss",
-    "pubDate": "2026-12-29T10:53:42.000Z",
-    "category": "world",
-    "imageUrl": null
-  },
-  {
-    "id": "https://www.bbc.co.uk/news/articles/c68jj8vmkvpko#0",
-    "originalTitle": "Hasina's foiled homecoming tests India's gamble on Bangladesh",
-    "urduTitle": "Hasina's foiled homecoming tests India's gamble on Bangladesh",
-    "urduSummary": "Hasina’s failed homecoming exposes India’s risky bet on the Awami League and strains ties with Dhaka.",
-    "source": "BBC World",
-    "link": "https://www.bbc.co.uk/news/articles/c68jj8vmkvpko?at_medium=RSS&at_campaign=rss",
-    "pubDate": "2026-12-29T00:02:30.000Z",
-    "category": "world",
-    "imageUrl": null
-  },
-  {
-    "id": "https://www.aljazeera.com/?t=1798501850",
-    "originalTitle": "Thousands flee Sudan border fighting as Ethiopia tensions rise",
-    "urduTitle": "Thousands flee Sudan border fighting as Ethiopia tensions rise",
-    "urduSummary": "UN chief warns of 'devastating consequences' if Sudan, Ethiopia and regional powers fail to end hostilities.",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/29/thousands-flee-sudan-border-fighting-as-ethiopia-tensions-rise?traffic_source=rss",
-    "pubDate": "2026-12-29T02:11:39.000Z",
-    "category": "world",
-    "imageUrl": null
-  },
-  {
-    "id": "https://www.aljazeera.com/?t=1798509241",
-    "originalTitle": "Eastern Libya’s new military commander Saddam Haftar takes oath",
-    "urduTitle": "Eastern Libya’s new military commander Saddam Haftar takes oath",
-    "urduSummary": "Eastern Libya’s new military commander Saddam Haftar takes oath",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/video/newsfeed/2026/12/29/eastern-libyas-new-military-commander-saddam-haftar-takes-oath?traffic_source=rss",
-    "pubDate": "2026-12-29T01:57:06.000Z",
-    "category": "world",
-    "imageUrl": null
-  },
-  {
-    "id": "https://www.aljazeera.com/?t=1798499694",
-    "originalTitle": "What does the US stand to gain from attacking Cuba?",
-    "urduTitle": "What does the US stand to gain from attacking Cuba?",
-    "urduSummary": "Experts question Trump’s security rationale, pointing instead to US political and economic interests in Cuba.",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/29/what-does-the-us-stand-to-gain-from-attacking-cuba?traffic_source=rss",
-    "pubDate": "2026-12-29T01:54:56.000Z",
-    "category": "world",
-    "imageUrl": null
-  },
-  {
-    "id": "https://www.bbc.co.uk/news/articles/cm755z9y31plo#0",
-    "originalTitle": "Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh",
-    "urduTitle": "Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh",
-    "urduSummary": "Despite facing a death sentence, the 79-year-old leader has said she wants to return from exile.",
-    "source": "BBC World",
-    "link": "https://www.bbc.co.uk/news/articles/cm755z9y31plo?at_medium=RSS&at_campaign=rss",
-    "pubDate": "2026-12-28T10:58:53.000Z",
     "category": "world",
     "imageUrl": null
   }
