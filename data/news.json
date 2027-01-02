@@ -1,5 +1,38 @@
 [
   {
+    "id": "https://www.aljazeera.com/?t=1798862461",
+    "originalTitle": "Eyewitness captures moment US-Israel strike hits Iran",
+    "urduTitle": "Eyewitness captures moment US-Israel strike hits Iran",
+    "urduSummary": "Eyewitness footage from Iran’s northeastern city of Mashhad captures the moment US-Israeli strike hits Iran.",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/eyewitness-captures-moment-us-israel-strike-hits-iran?traffic_source=rss",
+    "pubDate": "2027-01-02T04:03:12.000Z",
+    "category": "world",
+    "imageUrl": null
+  },
+  {
+    "id": "https://www.aljazeera.com/?t=1798858630",
+    "originalTitle": "US-Israel strikes target Iran’s supreme leader and other officials: Reports",
+    "urduTitle": "US-Israel strikes target Iran’s supreme leader and other officials: Reports",
+    "urduSummary": "Iran’s former chief nuclear negotiator Saeed Jalili is killed in renewed US-Israeli attack.",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/news/2027/1/2/us-israel-strikes-target-irans-supreme-leader-and-other-officials-reports?traffic_source=rss",
+    "pubDate": "2027-01-02T03:52:07.000Z",
+    "category": "world",
+    "imageUrl": null
+  },
+  {
+    "id": "https://www.aljazeera.com/?t=1798857830",
+    "originalTitle": "Explosions rock Baghdad’s Green Zone after strikes on PMF headquarters",
+    "urduTitle": "Explosions rock Baghdad’s Green Zone after strikes on PMF headquarters",
+    "urduSummary": "Footage shows smoke rising over Baghdad as explosions and sirens are heard in the Iraqi capital’s Green Zone",
+    "source": "Al Jazeera",
+    "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/explosions-rock-baghdads-green-zone-after-strikes-on-pmf-headquarters?traffic_source=rss",
+    "pubDate": "2027-01-02T02:47:19.000Z",
+    "category": "world",
+    "imageUrl": null
+  },
+  {
     "id": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o#0",
     "originalTitle": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
     "urduTitle": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
@@ -513,39 +546,6 @@
     "source": "Al Jazeera",
     "link": "https://www.aljazeera.com/video/newsfeed/2026/12/29/astronauts-complete-spacewalk-to-repair-iss-cooling-system?traffic_source=rss",
     "pubDate": "2026-12-29T23:58:34.000Z",
-    "category": "world",
-    "imageUrl": null
-  },
-  {
-    "id": "https://www.bbc.co.uk/news/articles/ckg55yr1yv29o#0",
-    "originalTitle": "US strike on Havana in maps and images",
-    "urduTitle": "US strike on Havana in maps and images",
-    "urduSummary": "Satellite images showed at least one building had been almost entirely destroyed.",
-    "source": "BBC World",
-    "link": "https://www.bbc.co.uk/news/articles/ckg55yr1yv29o?at_medium=RSS&at_campaign=rss",
-    "pubDate": "2026-12-29T13:34:52.000Z",
-    "category": "world",
-    "imageUrl": null
-  },
-  {
-    "id": "https://www.bbc.co.uk/news/articles/c63ee4ne5k4wo#0",
-    "originalTitle": "One dead and five injured after California Sikh temple shooting",
-    "urduTitle": "One dead and five injured after California Sikh temple shooting",
-    "urduSummary": "Police say Sunday's incident appears to have been isolated and there is currently nothing to indicate the Sikh community was intentionally targeted.",
-    "source": "BBC World",
-    "link": "https://www.bbc.co.uk/news/articles/c63ee4ne5k4wo?at_medium=RSS&at_campaign=rss",
-    "pubDate": "2026-12-29T14:27:41.000Z",
-    "category": "world",
-    "imageUrl": null
-  },
-  {
-    "id": "https://www.aljazeera.com/?t=1798561556",
-    "originalTitle": "UN Security Council members spar over US strike on Cuba, international law",
-    "urduTitle": "UN Security Council members spar over US strike on Cuba, international law",
-    "urduSummary": "China and Russia were among the members warning that the US was destabilising the international order with Cuba attack.",
-    "source": "Al Jazeera",
-    "link": "https://www.aljazeera.com/news/2026/12/29/un-security-council-members-spar-over-us-strike-on-cuba-international-law?traffic_source=rss",
-    "pubDate": "2026-12-29T19:15:05.000Z",
     "category": "world",
     "imageUrl": null
   }
